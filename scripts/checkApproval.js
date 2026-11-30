@@ -49,11 +49,13 @@ async function main() {
   const botToken = process.env.TELEGRAM_BOT_TOKEN;
   const chatId = String(process.env.TELEGRAM_CHAT_ID);
   const linkedinToken = process.env.LINKEDIN_ACCESS_TOKEN;
+  const linkedinOrgId = process.env.LINKEDIN_ORG_ID;
 
   if (!groqKey) throw new Error("Missing GROQ_API_KEY env var");
   if (!botToken) throw new Error("Missing TELEGRAM_BOT_TOKEN env var");
   if (!chatId) throw new Error("Missing TELEGRAM_CHAT_ID env var");
   if (!linkedinToken) throw new Error("Missing LINKEDIN_ACCESS_TOKEN env var");
+  if (!linkedinOrgId) throw new Error("Missing LINKEDIN_ORG_ID env var");
 
   const pending = JSON.parse(fs.readFileSync(PENDING_PATH, "utf8"));
 
@@ -104,6 +106,7 @@ async function main() {
         const imageUrl = pending.imagePrompt ? getImageUrl(pending.imagePrompt, pollinationsKey) : null;
         const id = await publishPost({
           accessToken: linkedinToken,
+          orgId: linkedinOrgId,
           text: pending.postText,
           imageUrl,
         });

@@ -3,7 +3,10 @@ const { URL } = require("url");
 
 const PORT = 8080;
 const REDIRECT_URI = `http://localhost:${PORT}/callback`;
-const SCOPES = "openid profile w_member_social";
+// w_organization_social posts as the company page (not the authorizing member) -
+// requires the app's "Community Management API" product to be approved first,
+// and you must be an admin of the page. See README for setup.
+const SCOPES = "w_organization_social";
 
 function readEnvOrExit(name) {
   const val = process.env[name];
@@ -79,7 +82,9 @@ function main() {
       console.log(tokenData.access_token);
       console.log(`\nExpires in ${tokenData.expires_in} seconds (~${Math.round(tokenData.expires_in / 86400)} days).`);
       console.log("LinkedIn access tokens for self-serve apps do not auto-refresh.");
-      console.log("Re-run this script to get a new token before it expires.\n");
+      console.log("Re-run this script to get a new token before it expires.");
+      console.log("\nAlso set LINKEDIN_ORG_ID as a GitHub secret - the numeric company page ID");
+      console.log("(find it in the page's admin URL: linkedin.com/company/<ID>/admin/).\n");
     } catch (err) {
       res.writeHead(500, { "Content-Type": "text/plain" });
       res.end("Token exchange failed, check the terminal.");

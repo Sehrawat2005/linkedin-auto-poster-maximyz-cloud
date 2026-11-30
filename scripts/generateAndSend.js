@@ -2,36 +2,49 @@ const fs = require("fs");
 const path = require("path");
 const { generatePost } = require("./generatePost");
 const { getTrendingContext } = require("./fetchTrendingContext");
-const { discoverCandidates, generateDiscoveredPost } = require("./discoverTopic");
+const { discoverAwsCandidates, generateAwsPost, pickIndustry, generateCaseStudyPost } = require("./discoverTopic");
 const { sendDraftForReview } = require("./sendDraft");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
 const HISTORY_PATH = path.join(__dirname, "..", "history.json");
 
 function loadHistory() {
-  return JSON.parse(fs.readFileSync(HISTORY_PATH, "utf8"));
+  const history = JSON.parse(fs.readFileSync(HISTORY_PATH, "utf8"));
+  history.usedIndustries = history.usedIndustries || [];
+  return history;
 }
 
-function recordHistory({ topic, sourceObjectId }) {
+function recordHistory({ topic, sourceObjectId, industry }) {
   const history = loadHistory();
   if (sourceObjectId) {
     history.usedObjectIds = [...(history.usedObjectIds || []), sourceObjectId].slice(-100);
   }
   history.usedTopics = [...(history.usedTopics || []), topic].slice(-40);
+  if (industry) {
+    history.usedIndustries = [...history.usedIndustries, industry].slice(-20);
+  }
   fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2) + "\n");
 }
 
+// AWS news takes priority whenever something fresh and unused turns up; otherwise
+// this rotates through a case-study-style post for one of the business industries
+// (never the same industry a 3rd post in a row - see pickIndustry in discoverTopic.js).
 async function generateDiscoveryDraft({ groqKey, pollinationsKey, botToken, chatId, pending }) {
   const history = loadHistory();
-  const candidates = await discoverCandidates(history.usedObjectIds || []);
-  const result = await generateDiscoveredPost({ candidates, usedTopics: history.usedTopics || [], groqKey });
+  const awsCandidates = await discoverAwsCandidates(history.usedObjectIds || []);
 
-  console.log(
-    `Discovered topic: "${result.topic}"${result.sourceTitle ? ` (from: ${result.sourceTitle})` : " (self-proposed)"}`
-  );
+  let result;
+  if (awsCandidates.length > 0) {
+    result = await generateAwsPost({ candidates: awsCandidates, usedTopics: history.usedTopics || [], groqKey });
+    console.log(`AWS priority topic: "${result.topic}" (from: ${result.sourceTitle})`);
+  } else {
+    const industry = pickIndustry(history.usedIndustries);
+    result = await generateCaseStudyPost({ industry, usedTopics: history.usedTopics || [], groqKey });
+    console.log(`Case-study topic (${industry}): "${result.topic}"`);
+  }
 
   await sendDraftForReview({ ...result, source: "discovery", botToken, chatId, pending, groqKey, pollinationsKey });
-  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId });
+  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, industry: result.industry });
 }
 
 async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, chatId, pending }) {

@@ -2,16 +2,11 @@
 // Bump this periodically - see https://learn.microsoft.com/en-us/linkedin/marketing/versioning
 const LINKEDIN_VERSION = "202610";
 
-async function getAuthorUrn(accessToken) {
-  const res = await fetch("https://api.linkedin.com/v2/userinfo", {
-    headers: { Authorization: `Bearer ${accessToken}` },
-  });
-  if (!res.ok) {
-    const body = await res.text();
-    throw new Error(`LinkedIn userinfo error ${res.status}: ${body}`);
-  }
-  const data = await res.json();
-  return `urn:li:person:${data.sub}`;
+// Posting as the company page, not the authorizing member - the author URN is
+// built directly from the org's numeric page ID rather than resolved via
+// /v2/userinfo (which would just return the member who authorized the app).
+function getAuthorUrn(orgId) {
+  return `urn:li:organization:${orgId}`;
 }
 
 async function uploadImage(accessToken, authorUrn, imageUrl) {
@@ -52,8 +47,8 @@ async function uploadImage(accessToken, authorUrn, imageUrl) {
   return imageUrn;
 }
 
-async function publishPost({ accessToken, text, imageUrl }) {
-  const authorUrn = await getAuthorUrn(accessToken);
+async function publishPost({ accessToken, orgId, text, imageUrl }) {
+  const authorUrn = getAuthorUrn(orgId);
 
   const body = {
     author: authorUrn,
@@ -93,3 +88,4 @@ async function publishPost({ accessToken, text, imageUrl }) {
 }
 
 module.exports = { getAuthorUrn, uploadImage, publishPost };
+
