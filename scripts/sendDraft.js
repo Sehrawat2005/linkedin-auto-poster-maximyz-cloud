@@ -1,7 +1,8 @@
 const fs = require("fs");
 const path = require("path");
-const { getImageUrl, generateScenePrompt } = require("./generateImage");
-const { sendMessage, sendPhoto } = require("./telegram");
+const { generateScenePrompt } = require("./generateImage");
+const { getBrandedImageBuffer, extractHeadline } = require("./brandImage");
+const { sendMessage, sendPhotoBuffer } = require("./telegram");
 const { ensureWebsiteLink } = require("./websiteLink");
 const { applyBoldMarkers } = require("./boldText");
 
@@ -35,15 +36,18 @@ function sanitizePostText(text) {
 
 // Pollinations occasionally rate-limits (503/400 "failed to get HTTP URL
 // content") under load and needs more than a couple quick retries to recover -
-// observed needing up to 4 attempts with ~10-15s gaps in practice.
-async function trySendPhoto(botToken, chatId, imageUrl) {
+// observed needing up to 4 attempts with ~10-15s gaps in practice. Retries the
+// whole fetch+brand pipeline, not just the Telegram send, since the fetch is
+// where the rate-limit actually happens.
+async function tryGetAndSendBrandedPhoto({ botToken, chatId, imagePrompt, headlineText, pollinationsKey }) {
   const delays = [5000, 10000, 15000];
   for (let attempt = 1; attempt <= 4; attempt++) {
     try {
-      await sendPhoto(botToken, chatId, imageUrl);
+      const buffer = await getBrandedImageBuffer({ imagePrompt, headlineText, pollinationsKey });
+      await sendPhotoBuffer(botToken, chatId, buffer);
       return true;
     } catch (err) {
-      console.warn(`sendPhoto attempt ${attempt} failed: ${err.message}`);
+      console.warn(`Branded image attempt ${attempt} failed: ${err.message}`);
       if (attempt < 4) await sleep(delays[attempt - 1]);
     }
   }
@@ -71,7 +75,6 @@ async function sendDraftForReview({
   // plain concept text is stored; the keyed URL is built fresh in-memory
   // wherever it's actually needed (here, and again at publish time).
   let imagePrompt = null;
-  let imageUrl = null;
   if (IMAGES_ENABLED) {
     // The raw topic phrase is too abstract for the image model on its own (it
     // tends to free-associate on one word and produce something unrelated) -
@@ -83,7 +86,6 @@ async function sendDraftForReview({
     } catch (err) {
       console.warn(`Scene prompt generation failed, falling back to topic (non-fatal): ${err.message}`);
     }
-    imageUrl = getImageUrl(imagePrompt, pollinationsKey);
   }
 
   const sentMessage = await sendMessage(
@@ -119,7 +121,13 @@ async function sendDraftForReview({
   fs.writeFileSync(PENDING_PATH, JSON.stringify(pending, null, 2) + "\n");
 
   if (IMAGES_ENABLED) {
-    const photoSent = await trySendPhoto(botToken, chatId, imageUrl);
+    const photoSent = await tryGetAndSendBrandedPhoto({
+      botToken,
+      chatId,
+      imagePrompt,
+      headlineText: extractHeadline(postText),
+      pollinationsKey,
+    });
     if (!photoSent) {
       console.warn("Image failed to send after retries - continuing text-only, LinkedIn publish will skip the image too.");
       pending.imagePrompt = null;
