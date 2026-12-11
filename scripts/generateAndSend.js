@@ -14,7 +14,15 @@ function loadHistory() {
   return history;
 }
 
-function recordHistory({ topic, sourceObjectId, industry }) {
+// Hashtags always sit on their own line at the end of the post - pull them from
+// there rather than scanning the whole text, so a stray "#1" in a body point
+// about e.g. pricing tiers doesn't get mistaken for a hashtag.
+function extractHashtags(postText) {
+  const lastLine = postText.trim().split("\n").pop() || "";
+  return (lastLine.match(/#[a-z0-9_]+/gi) || []).map((h) => h.toLowerCase());
+}
+
+function recordHistory({ topic, sourceObjectId, industry, postText }) {
   const history = loadHistory();
   if (sourceObjectId) {
     history.usedObjectIds = [...(history.usedObjectIds || []), sourceObjectId].slice(-100);
@@ -22,6 +30,10 @@ function recordHistory({ topic, sourceObjectId, industry }) {
   history.usedTopics = [...(history.usedTopics || []), topic].slice(-40);
   if (industry) {
     history.usedIndustries = [...history.usedIndustries, industry].slice(-20);
+  }
+  const newHashtags = postText ? extractHashtags(postText) : [];
+  if (newHashtags.length) {
+    history.usedHashtags = [...(history.usedHashtags || []), ...newHashtags].slice(-60);
   }
   fs.writeFileSync(HISTORY_PATH, JSON.stringify(history, null, 2) + "\n");
 }
@@ -35,22 +47,33 @@ async function generateDiscoveryDraft({ groqKey, pollinationsKey, botToken, chat
 
   let result;
   if (awsCandidates.length > 0) {
-    result = await generateAwsPost({ candidates: awsCandidates, usedTopics: history.usedTopics || [], groqKey });
+    result = await generateAwsPost({
+      candidates: awsCandidates,
+      usedTopics: history.usedTopics || [],
+      usedHashtags: history.usedHashtags || [],
+      groqKey,
+    });
     console.log(`AWS priority topic: "${result.topic}" (from: ${result.sourceTitle})`);
   } else {
     const industry = pickIndustry(history.usedIndustries);
-    result = await generateCaseStudyPost({ industry, usedTopics: history.usedTopics || [], groqKey });
+    result = await generateCaseStudyPost({
+      industry,
+      usedTopics: history.usedTopics || [],
+      usedHashtags: history.usedHashtags || [],
+      groqKey,
+    });
     console.log(`Case-study topic (${industry}): "${result.topic}"`);
   }
 
   await sendDraftForReview({ ...result, source: "discovery", botToken, chatId, pending, groqKey, pollinationsKey });
-  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, industry: result.industry });
+  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, industry: result.industry, postText: result.postText });
 }
 
 async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, chatId, pending }) {
   console.log(`Generating post for custom topic: "${topic}"`);
+  const history = loadHistory();
   const headlines = await getTrendingContext(topic);
-  const postText = await generatePost(topic, groqKey, headlines);
+  const postText = await generatePost(topic, groqKey, headlines, history.usedHashtags || []);
 
   await sendDraftForReview({
     topic,
@@ -67,7 +90,7 @@ async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, 
     pollinationsKey,
   });
 
-  recordHistory({ topic, sourceObjectId: null });
+  recordHistory({ topic, sourceObjectId: null, postText });
 }
 
 async function main() {

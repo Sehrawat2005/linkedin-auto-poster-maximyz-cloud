@@ -3,6 +3,7 @@ const path = require("path");
 const { getImageUrl, generateScenePrompt } = require("./generateImage");
 const { sendMessage, sendPhoto } = require("./telegram");
 const { ensureWebsiteLink } = require("./websiteLink");
+const { applyBoldMarkers } = require("./boldText");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
 
@@ -25,7 +26,11 @@ function sanitizePostText(text) {
     .replace(/\\t/g, " ")
     .replace(/→/g, "-") // → arrow -> plain hyphen
     .replace(/[‑–—]/g, "-"); // non-breaking hyphen / en/em dash -> plain hyphen
-  return ensureWebsiteLink(cleaned);
+
+  // Converts the model's **headline/keyword** markers into real bold Unicode
+  // text (see boldText.js) - applied last, after the website-link guarantee,
+  // since the CTA line it may insert never contains bold markers anyway.
+  return applyBoldMarkers(ensureWebsiteLink(cleaned));
 }
 
 // Pollinations occasionally rate-limits (503/400 "failed to get HTTP URL

@@ -90,6 +90,12 @@ ${postText}
     body: JSON.stringify({
       model: GROQ_MODEL,
       messages: [{ role: "user", content: prompt }],
+      // gpt-oss spends tokens on hidden reasoning before the visible answer -
+      // at the default "medium" effort that can eat the whole budget before
+      // the model finishes the scene description. Lowering effort and raising
+      // the ceiling leaves enough room for the full output.
+      reasoning_effort: "low",
+      max_completion_tokens: 1500,
     }),
   });
 
