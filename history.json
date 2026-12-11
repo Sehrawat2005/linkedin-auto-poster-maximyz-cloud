@@ -1,9 +1,11 @@
 {
   "usedObjectIds": [
-    "50821307"
+    "50821307",
+    "50808794"
   ],
   "usedTopics": [
-    "AWS post‑quantum cryptography rollout and its business impact"
+    "AWS post‑quantum cryptography rollout and its business impact",
+    "EU DMA gatekeeper rules force AWS users to adapt quickly"
   ],
   "usedIndustries": []
 }
