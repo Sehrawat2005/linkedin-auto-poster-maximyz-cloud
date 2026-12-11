@@ -1,13 +1,13 @@
 {
-  "status": "idle",
-  "telegramOffset": 0,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "status": "awaiting_review",
+  "telegramOffset": 827676823,
+  "topic": "EU DMA gatekeeper rules force AWS users to adapt quickly",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "EU designates AWS and Azure as \"gatekeepers\"",
+  "sourceUrl": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+  "sourceObjectId": "50808794",
+  "postText": "EU gatekeeper rules are reshaping your AWS strategy\n\n- The DMA now labels AWS as a gatekeeper, meaning European businesses must meet new transparency and data-portability obligations within six months. We’ve already mapped the required changes for dozens of EU clients, ensuring a smooth transition.\n\n- Expect stricter interoperability demands; you’ll need to offer seamless switching between cloud providers and expose core API functionalities to regulators. Our automated compliance layer can expose the necessary APIs without rewriting your core business logic.\n\n- Non-compliance can trigger hefty fines and restrict market access. By integrating continuous monitoring, we turn compliance into an ongoing operational advantage.\n\n- We help redesign workloads for modularity, embed automated reporting, and negotiate contractual safeguards so your AWS environment stays competitive and compliant. The result is a resilient, audit-ready architecture that scales as your market expands.\n\n- We partner with EU legal experts to translate DMA clauses into concrete cloud-service contracts, protecting you from unexpected liabilities. Our templates are continuously updated, so you never fall behind regulatory revisions.\n\nReady to future-proof your cloud with a partner who knows the DMA inside out?\n\nLearn more about how Maximyz Cloud can help: https://maximyzcloud.com\n\n#aws\n#cloudcompliance\n#euregulation\n#digitaltransformation\n#maximyzcloud\n#dma",
+  "imagePrompt": "A premium 3D isometric illustration of a massive steel gate labeled with the recognizable AWS “cloud” icon, its hinges painted in the EU flag’s blue‑yellow‑red stripes. The gate stands before a realistic AWS server rack (racks of blade servers with subtle “AWS” branding on the front panels). Data packets—small translucent cubes—stream through an opened gate portal toward a neighboring generic cloud silhouette, symbolizing cross‑provider portability. Above the rack, a sleek compliance console with blinking gauges monitors the flow. Cool steel greys and EU‑flag colors dominate, lit by soft overhead warehouse lighting that casts gentle shadows, emphasizing the industrial, regulatory‑compliance atmosphere.",
+  "draftMessageId": 10
 }
