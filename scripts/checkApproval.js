@@ -3,7 +3,7 @@ const path = require("path");
 const { getUpdates, sendMessage, answerCallbackQuery, clearInlineKeyboard } = require("./telegram");
 const { publishPost } = require("./postToLinkedIn");
 const { generateDiscoveryDraft, generateCustomDraft } = require("./generateAndSend");
-const { getImageUrl } = require("./generateImage");
+const { getBrandedImageBuffer, extractHeadline } = require("./brandImage");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
 
@@ -103,12 +103,23 @@ async function main() {
       try {
         // Rebuilt fresh here rather than read from pending.json - the key must
         // never be persisted to a file the bot commits to the (public) repo.
-        const imageUrl = pending.imagePrompt ? getImageUrl(pending.imagePrompt, pollinationsKey) : null;
+        let imageBuffer = null;
+        if (pending.imagePrompt) {
+          try {
+            imageBuffer = await getBrandedImageBuffer({
+              imagePrompt: pending.imagePrompt,
+              headlineText: extractHeadline(pending.postText),
+              pollinationsKey,
+            });
+          } catch (err) {
+            console.warn(`Branded image generation failed at publish time (continuing text-only): ${err.message}`);
+          }
+        }
         const id = await publishPost({
           accessToken: linkedinToken,
           orgId: linkedinOrgId,
           text: pending.postText,
-          imageUrl,
+          imageBuffer,
         });
         console.log(`Published. Post id: ${id}`);
 

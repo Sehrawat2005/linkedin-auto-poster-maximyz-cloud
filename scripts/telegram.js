@@ -47,6 +47,26 @@ async function sendPhoto(token, chatId, photoUrl, caption) {
   return data.result;
 }
 
+// For an image that only exists in memory (the branded/composited buffer) -
+// sent as an actual file upload (multipart) rather than a URL for Telegram's
+// servers to fetch.
+async function sendPhotoBuffer(token, chatId, buffer, caption) {
+  const form = new FormData();
+  form.append("chat_id", chatId);
+  if (caption) form.append("caption", caption);
+  form.append("photo", new Blob([buffer], { type: "image/png" }), "post.png");
+
+  const res = await fetch(`${TELEGRAM_API}${token}/sendPhoto`, {
+    method: "POST",
+    body: form,
+  });
+  const data = await res.json();
+  if (!res.ok || !data.ok) {
+    throw new Error(`Telegram sendPhoto failed: ${JSON.stringify(data)}`);
+  }
+  return data.result;
+}
+
 async function getUpdates(token, offset) {
   const url = new URL(`${TELEGRAM_API}${token}/getUpdates`);
   url.searchParams.set("timeout", "0");
@@ -90,4 +110,4 @@ async function clearInlineKeyboard(token, chatId, messageId) {
   }
 }
 
-module.exports = { sendMessage, sendPhoto, getUpdates, answerCallbackQuery, clearInlineKeyboard };
+module.exports = { sendMessage, sendPhoto, sendPhotoBuffer, getUpdates, answerCallbackQuery, clearInlineKeyboard };

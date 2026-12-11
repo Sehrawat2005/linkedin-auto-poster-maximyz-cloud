@@ -9,7 +9,7 @@ function getAuthorUrn(orgId) {
   return `urn:li:organization:${orgId}`;
 }
 
-async function uploadImage(accessToken, authorUrn, imageUrl) {
+async function uploadImage(accessToken, authorUrn, imageBytes) {
   const initRes = await fetch("https://api.linkedin.com/rest/images?action=initializeUpload", {
     method: "POST",
     headers: {
@@ -28,12 +28,6 @@ async function uploadImage(accessToken, authorUrn, imageUrl) {
   const uploadUrl = initData.value.uploadUrl;
   const imageUrn = initData.value.image;
 
-  const imageRes = await fetch(imageUrl);
-  if (!imageRes.ok) {
-    throw new Error(`Failed to download image from ${imageUrl}: ${imageRes.status}`);
-  }
-  const imageBytes = Buffer.from(await imageRes.arrayBuffer());
-
   const uploadRes = await fetch(uploadUrl, {
     method: "PUT",
     headers: { Authorization: `Bearer ${accessToken}` },
@@ -47,7 +41,7 @@ async function uploadImage(accessToken, authorUrn, imageUrl) {
   return imageUrn;
 }
 
-async function publishPost({ accessToken, orgId, text, imageUrl }) {
+async function publishPost({ accessToken, orgId, text, imageBuffer }) {
   const authorUrn = getAuthorUrn(orgId);
 
   const body = {
@@ -63,8 +57,8 @@ async function publishPost({ accessToken, orgId, text, imageUrl }) {
     isReshareDisabledByAuthor: false,
   };
 
-  if (imageUrl) {
-    const imageUrn = await uploadImage(accessToken, authorUrn, imageUrl);
+  if (imageBuffer) {
+    const imageUrn = await uploadImage(accessToken, authorUrn, imageBuffer);
     body.content = { media: { id: imageUrn } };
   }
 
