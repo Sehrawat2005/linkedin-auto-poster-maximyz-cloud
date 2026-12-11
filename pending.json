@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 0,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "AWS post‑quantum cryptography rollout and its business impact",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Post-Quantum Cryptography on AWS After the NSA Advisory",
+  "sourceUrl": "https://dispatch.altivlabs.com/post-quantum-cryptography-on-aws-after-the-nsa-advisory/",
+  "sourceObjectId": "50821307",
+  "postText": "Are you ready for quantum-proof workloads on AWS?\n\n- The NSA’s recent advisory flagged vulnerable cryptographic algorithms, and AWS now offers built-in post-quantum encryption services.\nThese algorithms are designed to resist attacks from both classical and future quantum computers.\n\n- For enterprises, this means you can protect data in transit and at rest without redesigning your entire stack; the new services integrate with KMS and IAM.\nYou can enable them via the AWS Management Console or Terraform modules, preserving existing IAM policies.\n\n- However, compliance timelines are tight. If your contracts rely on legacy RSA/ECC keys, you risk non-compliance as regulators begin to mandate quantum-resistant algorithms.\nMissing the window could force costly re-architecting and expose you to audit penalties.\n\n- At Maximyz Cloud we’ve already piloted these primitives across multi-region deployments, automating key rotation and testing performance impact, so your migration can be seamless. Learn more at https://maximyzcloud.com\nOur automated pipelines also benchmark latency to ensure service-level expectations stay intact.\n\n- Looking ahead, AWS plans to extend post-quantum support to services like RDS and S3, meaning early adopters will gain a competitive edge.\nWe recommend starting with a risk assessment to prioritize critical workloads.\n\nWhat quantum-ready steps have you taken for your AWS workloads?\n\n#aws\n#cloudsecurity\n#postquantum\n#digitaltransformation\n#maximyzcloud",
+  "imagePrompt": "A premium 3‑D isometric illustration centered on an AWS KMS hardware security module (a sealed metal key vault) whose lock is replaced by a glowing lattice‑wave symbol representing a post‑quantum algorithm. Beside the vault, a Terraform orange gear‑shaped module hands over a new key, while a classic RSA key on a nearby rack is shown fading. Data packets travel through a transparent conduit connecting the vault to stylized AWS service icons (RDS, S3) in the background. Cool teal‑blue lighting with amber highlights on the quantum lock, against a muted slate‑gray data‑center environment. The composition conveys seamless migration to quantum‑resistant encryption within the AWS ecosystem.",
+  "draftMessageId": 6
 }

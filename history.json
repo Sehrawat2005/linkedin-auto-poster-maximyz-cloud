@@ -1,5 +1,9 @@
 {
-  "usedObjectIds": [],
-  "usedTopics": [],
+  "usedObjectIds": [
+    "50821307"
+  ],
+  "usedTopics": [
+    "AWS post‑quantum cryptography rollout and its business impact"
+  ],
   "usedIndustries": []
 }
