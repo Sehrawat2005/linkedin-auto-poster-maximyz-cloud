@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676825,
-  "topic": "Amazon OpenSearch Service adds native intelligent ingestion from S3",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-  "sourceObjectId": "03975967f9d6f735c2bb422505d65a5201a62ef5",
-  "postText": "𝐒𝐞𝐚𝐫𝐜𝐡 𝐲𝐨𝐮𝐫 𝐝𝐚𝐭𝐚 𝐢𝐧 𝐬𝐞𝐜𝐨𝐧𝐝𝐬, 𝐧𝐨 𝐩𝐢𝐩𝐞𝐥𝐢𝐧𝐞𝐬 𝐧𝐞𝐞𝐝𝐞𝐝\n\n- 𝐈𝐧𝐭𝐞𝐥𝐥𝐢𝐠𝐞𝐧𝐭 𝐢𝐧𝐠𝐞𝐬𝐭𝐢𝐨𝐧 lets you point OpenSearch at an S3 bucket and make every file searchable instantly, cutting weeks of ETL work.\n\n- With a single console click or API call, you avoid building custom Lambda functions, reducing both cost and operational risk.\n\n- The feature supports common formats like CSV, JSON and Parquet, so legacy logs, analytics exports, and data lake snapshots become queryable without moving data.\n\n- For businesses, this means faster insights, lower latency for dashboards, and a simpler compliance audit trail because the original files stay untouched.\n\n- At Maximyz Cloud we routinely design OpenSearch pipelines for clients; now we can deliver searchable data lakes in days, not months, and focus our expertise on higher-value analytics and security.\n\nReady to turn your S3 stores into instant search hubs? Learn how we can accelerate your implementation at https://maximyzcloud.com\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awslambda\n#search",
-  "imagePrompt": "A photorealistic technical illustration centered on an Amazon OpenSearch cluster represented by a sleek, glass‑fronted rack of servers, each with subtle “OpenSearch” insignia on the panels. In front of the rack, a transparent, semi‑open S3 bucket (metallic bucket shape with the AWS “s3” logo) pours a continuous stream of data files—visible CSV sheets, JSON documents, and Parquet blocks—directly into the rack’s intake vents. Light beams follow the data flow, turning into searchable “magnifying‑glass” icons as they enter the servers, illustrating instant indexing. The background shows a minimal data‑center aisle with subtle blue‑gray lighting, emphasizing a clean, efficient environment. Color palette: cool blues, soft whites, and muted steel gray with orange highlights on the data‑file stream. Style: premium 3D photorealistic rendering with shallow depth‑of‑field to keep the OpenSearch rack as the focal point.",
-  "draftMessageId": 14
+  "status": "idle",
+  "telegramOffset": 827676827,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
