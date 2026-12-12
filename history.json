@@ -2,15 +2,18 @@
   "usedObjectIds": [
     "50821307",
     "50808794",
-    "03975967f9d6f735c2bb422505d65a5201a62ef5"
+    "03975967f9d6f735c2bb422505d65a5201a62ef5",
+    "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
     "EU DMA gatekeeper rules force AWS users to adapt quickly",
-    "Amazon OpenSearch Service adds native intelligent ingestion from S3"
+    "Amazon OpenSearch Service adds native intelligent ingestion from S3",
+    "OpenAI GPT-6.3 Astra now generally available on Amazon Bedrock"
   ],
   "usedIndustries": [],
   "usedHashtags": [
-    "#search"
+    "#search",
+    "#awslambda"
   ]
 }
