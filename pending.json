@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676828,
-  "topic": "OpenAI GPT-6.3 Astra now generally available on Amazon Bedrock",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "OpenAI GPT-6.3 Astra is generally available on Amazon Bedrock",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-gpt-6-3-astra-on-amazon-bedrock/",
-  "sourceObjectId": "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
-  "postText": "𝐑𝐞𝐚𝐝𝐲 𝐭𝐨 𝐥𝐞𝐭 𝐀𝐈 𝐰𝐫𝐢𝐭𝐞 𝐩𝐫𝐨𝐝𝐮𝐜𝐭𝐢𝐨𝐧-𝐠𝐫𝐚𝐝𝐞 𝐜𝐨𝐝𝐞 𝐟𝐨𝐫 𝐲𝐨𝐮?\n\n- 𝐆𝐏𝐓-𝟔.𝟑 𝐀𝐬𝐭𝐫𝐚 brings a new level of depth to Bedrock, handling complex coding, visual design, and engineering tasks with fewer prompts.\n\n- Its extended context window lets teams iterate faster, keeping revisions in memory across sessions, which reduces the back-and-forth that usually slows development.\n\n- For enterprises, the model’s professional-grade performance means you can embed AI-assisted workflows directly into CI/CD pipelines without sacrificing reliability.\n\n- At Maximyz Cloud we’ve already begun building 𝐢𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞-𝐚𝐬-𝐜𝐨𝐝𝐞 templates that provision Bedrock endpoints alongside your existing workloads, so you can start leveraging Astra today without a steep learning curve.\n\n- Want to see a demo of AI-generated micro-services code that passes our automated tests? Check out our case study and learn more at https://maximyzcloud.com.\n\nWhat’s the most exciting way you’d use a model that can design, code, and iterate autonomously?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awslambda",
-  "imagePrompt": "Central message: GPT‑6.3 Astra on Amazon Bedrock now lets enterprises embed an AI that can generate production‑grade code, designs, and infrastructure‑as‑code directly into CI/CD pipelines, dramatically speeding development.\n\nSpecific technology: OpenAI GPT‑6.3 Astra model running as an Amazon Bedrock endpoint, used to produce infrastructure‑as‑code (IaC) templates and micro‑service code that integrates with CI/CD pipelines (e.g., AWS Lambda, CloudFormation).\n\n**Visual concept (premium 3D illustration)**  \nA sleek, transparent “Bedrock” data‑center rack glows with a pulsing blue‑white core labeled “GPT‑6.3 Astra.” From the core, a vivid filament of light extends into a stylized CI/CD pipeline: a series of interconnected, metallic gears and conveyor belts ending in a glowing AWS Lambda icon and a stack of Terraform/CloudFormation IaC files. In the foreground, a realistic code editor window floats, its lines auto‑completing as the light touches them. The scene is set in a modern, dim‑lit server room with subtle ambient lighting, cool blues and steely grays punctuated by the bright cyan of the AI core. Perspective is slightly angled from lower left, emphasizing depth and the flow from AI core to code artifacts. The style is high‑detail photorealistic 3D with soft reflections and a clean, enterprise‑tech aesthetic.",
-  "draftMessageId": 19
+  "status": "idle",
+  "telegramOffset": 827676829,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
