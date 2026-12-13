@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676829,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "AWS Network Load Balancer adds QUIC Connection ID Encryption for stronger session privacy",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+  "sourceObjectId": "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
+  "postText": "𝐘𝐨𝐮𝐫 𝐭𝐫𝐚𝐟𝐟𝐢𝐜 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐚 𝐩𝐫𝐢𝐯𝐚𝐜𝐲 𝐮𝐩𝐠𝐫𝐚𝐝𝐞\n\n- 𝐐𝐔𝐈𝐂 𝐂𝐈𝐃 𝐄𝐧𝐜𝐫𝐲𝐩𝐭𝐢𝐨𝐧 on NLB shields routing data, stopping outsiders from mapping your back-end services.\n\n- This works seamlessly with existing QUIC passthrough, so you keep low-latency performance while gaining end-to-end confidentiality.\n\n- For multi-region architectures, encrypted IDs simplify compliance audits because connection metadata can no longer be intercepted.\n\n- Our teams at Maximyz Cloud have already integrated this feature into customer pipelines, automating the switch via 𝐈𝐧𝐟𝐫𝐚𝐬𝐭𝐫𝐮𝐜𝐭𝐮𝐫𝐞 𝐚𝐬 𝐂𝐨𝐝𝐞 and verifying no latency impact.\n\n- Want to protect sensitive APIs or financial workloads without re-architecting? We can design the rollout and update your CloudFormation stacks today.\n\nCurious how QUIC CID Encryption fits into your security roadmap? Let’s discuss.\n\nhttps://maximyzcloud.com\n\n#aws #cloudcomputing #cloudnative #infrastructureascode #networksecurity #quic",
+  "imagePrompt": "A premium 3D illustration centered on an AWS Network Load Balancer (NLB) hardware rack, its front panel glowing with the familiar “NLB” label. Emerging from the rack are two sleek, semi‑transparent data streams shaped like QUIC packets—small, rounded capsules with the letters “CID” etched on them. One stream is wrapped in a tight, glowing encryption coil (a vivid teal‑blue vortex) while the opposite stream remains unwrapped, highlighting the contrast. Behind the rack, a stylized multi‑region map (silhouette of continents) is faintly illuminated, with thin lines indicating cross‑region traffic. The perspective is slightly angled from lower left, giving depth to the rack and streams. Cool, corporate lighting casts soft highlights on metal surfaces; a subtle rim light accentuates the encryption coil. Color palette: AWS orange for the rack accents, deep navy background, teal‑blue for encryption, light gray for data streams, and muted earth tones for the map. Style: photorealistic technical illustration with cinematic lighting, emphasizing concrete AWS hardware and the encrypted QUIC CID concept.",
+  "draftMessageId": 24
 }
