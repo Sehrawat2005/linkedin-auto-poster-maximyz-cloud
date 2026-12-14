@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676830,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Infrastructure‑as‑code for Aurora CDC streams",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+  "sourceObjectId": "adb02e18fb97038daca8d1fe202ec108bcd56cff",
+  "postText": "𝐓𝐮𝐫𝐧 𝐂𝐃𝐂 𝐬𝐭𝐫𝐞𝐚𝐦𝐬 𝐢𝐧𝐭𝐨 𝐜𝐨𝐝𝐞 𝐚𝐧𝐝 𝐝𝐞𝐩𝐥𝐨𝐲 𝐭𝐡𝐞𝐦 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐜𝐥𝐢𝐜𝐤\n\n- With the new 𝐀𝐖𝐒::𝐃𝐒𝐐𝐋::𝐒𝐭𝐫𝐞𝐚𝐦 resource, you can define Aurora DSQL change data capture streams directly in CloudFormation, keeping your data pipelines version-controlled.\n\n- This eliminates manual setup of Kinesis targets and reduces drift between environments, making disaster-recovery testing and scaling far more reliable.\n\n- Because the CDC definition lives in the same stack as your Aurora cluster, updates propagate automatically, cutting deployment time from hours to minutes.\n\n- Our team at Maximyz Cloud routinely builds end-to-end data pipelines; leveraging this IaC capability lets us deliver repeatable, auditable solutions for real-time analytics and event-driven architectures.\n\n- Want to see how code-first CDC can accelerate your data strategy? Learn more at https://maximyzcloud.com.\n\nIs your organization ready to treat data streams as first-class infrastructure?\n\n#aws\n#cloudcomputing\n#infrastructureascode\n#cloudnative\n#devops",
+  "imagePrompt": "Central message: Define Aurora CDC streams as code with the new AWS::DSQL::Stream resource, enabling one‑click, version‑controlled deployment of change‑data‑capture pipelines.\n\nTechnology: AWS Aurora (Amazon RDS) CDC streams defined in CloudFormation via the AWS::DSQL::Stream resource, replacing manual Kinesis target setup.\n\nVisual concept (50‑80 words):\n\nA premium 3D illustration of an open AWS CloudFormation template file rendered as a translucent sheet of parchment, its YAML lines glowing faintly. Hovering above the sheet, a realistic Amazon Aurora database icon— a sleek, metallic cylinder with the Aurora logo— emits a pulsing data‑flow ribbon that morphs into a stylized Kinesis stream icon (a blue lightning‑shaped conduit). The ribbon then snaps into a single “Deploy” button that glows green. The scene sits on a dark‑gray tech desk with subtle ambient backlighting, color palette of deep indigo, Aurora orange, and Kinesis electric blue. Perspective is slightly angled, focusing on the Aurora cylinder and the flowing ribbon, emphasizing the code‑to‑stream pipeline. Artistic style: premium photorealistic 3D with cinematic lighting.",
+  "draftMessageId": 29
 }
