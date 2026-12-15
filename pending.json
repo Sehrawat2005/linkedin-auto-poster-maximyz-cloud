@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676831,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Policy‑Based Routing on AWS Transit Gateway gives fine‑grained traffic control",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+  "sourceObjectId": "98cce0ff4480d2a384956de58edcffa4555c39c3",
+  "postText": "𝐓𝐚𝐤𝐞 𝐜𝐨𝐧𝐭𝐫𝐨𝐥 𝐨𝐟 𝐞𝐯𝐞𝐫𝐲 𝐩𝐚𝐜𝐤𝐞𝐭 𝐚𝐜𝐫𝐨𝐬𝐬 𝐲𝐨𝐮𝐫 𝐀𝐖𝐒 𝐧𝐞𝐭𝐰𝐨𝐫𝐤\n\n- With 𝐏𝐨𝐥𝐢𝐜𝐲-𝐁𝐚𝐬𝐞𝐝 𝐑𝐨𝐮𝐭𝐢𝐧𝐠 (𝐏𝐁𝐑) on Transit Gateway, you can steer traffic by source IP, destination IP, port, or protocol-not just destination address. This adds the missing layer of granularity for hybrid and multi-VPC architectures.\n\n- PBR enables you to route high-priority workloads to low-latency links, while sending bulk traffic to cost-optimized paths. The result is better performance and lower spend without redesigning your VPC topology.\n\n- For security teams, PBR means you can isolate traffic for compliance scans or direct suspicious flows to dedicated inspection appliances, tightening your defense posture.\n\n- Our engineers at 𝐌𝐚𝐱𝐢𝐦𝐲𝐳 𝐂𝐥𝐨𝐮𝐝 have already built automated frameworks that integrate PBR rules into CI/CD pipelines, ensuring new services inherit optimal routing from day one.\n\n- Want to see PBR in action? Visit https://maximyzcloud.com to learn how we can help you redesign your network for speed, cost, and security.\n\nWhat routing challenges are you facing today?\n\n#aws\n#cloudcomputing\n#cloudnative\n#networksecurity\n#infrastructureascode\n#awscommunity",
+  "imagePrompt": "Central message: Policy‑Based Routing on AWS Transit Gateway lets you steer each packet by source, destination, port or protocol, giving granular control for performance, cost and security.\n\nTechnology: AWS Transit Gateway + Policy‑Based Routing (PBR) rules applied to VPC traffic, directing flows to different links (low‑latency, cost‑optimized, inspection appliances).\n\nVisual concept (isometric technical illustration, 3D‑styled):\n\nA detailed isometric view of an AWS Transit Gateway appliance (realistic black metal chassis with the AWS “Transit Gateway” label) at the center. Radiating from it are three distinct colored network “pipes”: a bright teal line to a low‑latency edge‑router (small rack with a lightning‑bolt icon), a muted amber line to a cost‑optimized internet‑gateway rack (simple box with a dollar sign), and a deep red line to a dedicated security‑inspection appliance (rack with a shield and magnifying glass). Around the gateway, several VPC “cloud” icons (transparent rounded cubes) are labeled with source IP ranges; tiny packet icons (small arrows) travel along the colored pipes, visibly split by a rule‑matrix panel hovering over the gateway that shows source/destination/port filters (mini‑grid icons). The scene is lit from a soft overhead glow, with a cool‑blue‑gray palette accented by the three pipe colors. Perspective is slightly tilted to showcase depth, emphasizing the central gateway as the decision point. Style: premium isometric 3D illustration with crisp edges and subtle shading, suitable for a LinkedIn technology editorial.",
+  "draftMessageId": 34
 }
