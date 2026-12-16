@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676832,
-  "topic": "AWS Deadline Cloud adds multi‑region Service‑Managed Fleets for faster, global compute scaling",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Deadline Cloud now supports multi-region fleets",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/deadline-cloud-multi-region-fleets/",
-  "sourceObjectId": "6f50513d76f0053e4d8dad78018353dc4071eda8",
-  "postText": "𝐒𝐜𝐚𝐥𝐞 𝐲𝐨𝐮𝐫 𝐫𝐞𝐧𝐝𝐞𝐫 𝐟𝐚𝐫𝐦 𝐚𝐜𝐫𝐨𝐬𝐬 𝐜𝐨𝐧𝐭𝐢𝐧𝐞𝐧𝐭𝐬 𝐰𝐢𝐭𝐡 𝐚 𝐬𝐢𝐧𝐠𝐥𝐞 𝐟𝐥𝐞𝐞𝐭\n\n- 𝐃𝐞𝐚𝐝𝐥𝐢𝐧𝐞 𝐂𝐥𝐨𝐮𝐝 now lets you run workers in multiple AWS Regions from one managed fleet, cutting latency for global teams.\n\n- No more manual copy-paste of configs; the service handles cross-region orchestration, so artists and engineers can focus on creativity, not infrastructure.\n\n- Multi-region capacity means you can tap into the nearest data center during spikes, reducing costs and meeting tight deadlines for visual effects, simulation, or gaming projects.\n\n- Our team at Maximyz Cloud has already built pipelines that leverage this capability, enabling seamless workload distribution and faster time-to-market for our clients.\n\n- Want to see how a multi-region fleet can accelerate your next project? Learn more at https://maximyzcloud.com.\n\nWhat global compute challenges are you facing today?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#devops\n#visualeffects",
-  "imagePrompt": "**Visual Concept**\n\nA premium 3D illustration centered on a sleek, translucent AWS “service‑managed fleet” icon—a stylized cluster of interconnected EC2‑shaped server nodes—floating above a globe. Radiating from the fleet are three glowing “region” arcs that land on realistic data‑center silhouettes placed on the continents (e.g., West US, EU‑Central, AP‑Southeast). Each data‑center shows a rack of physical servers with subtle blue‑white light, indicating active compute. The perspective is slightly angled, looking down at the globe with the fleet hovering 2‑3 feet above it, bathed in soft rim lighting. Color palette: AWS dark navy background, fleet in cyan‑teal glass, region arcs in amber‑orange, data‑center racks in steel gray with blue status LEDs. Style: photorealistic‑technical rendering with depth‑of‑field focus on the fleet, emphasizing global, multi‑region orchestration.",
-  "draftMessageId": 39
+  "status": "idle",
+  "telegramOffset": 827676833,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
