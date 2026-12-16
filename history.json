@@ -6,7 +6,8 @@
     "dad46e7e94ee0f6045ccd5ddcff9c94648ef8943",
     "bb69f164e6ce7ef2e8aa734524fd69c4136929c1",
     "adb02e18fb97038daca8d1fe202ec108bcd56cff",
-    "98cce0ff4480d2a384956de58edcffa4555c39c3"
+    "98cce0ff4480d2a384956de58edcffa4555c39c3",
+    "6f50513d76f0053e4d8dad78018353dc4071eda8"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -15,7 +16,8 @@
     "OpenAI GPT-6.3 Astra now generally available on Amazon Bedrock",
     "AWS Network Load Balancer adds QUIC Connection ID Encryption for stronger session privacy",
     "Infrastructure‑as‑code for Aurora CDC streams",
-    "Policy‑Based Routing on AWS Transit Gateway gives fine‑grained traffic control"
+    "Policy‑Based Routing on AWS Transit Gateway gives fine‑grained traffic control",
+    "AWS Deadline Cloud adds multi‑region Service‑Managed Fleets for faster, global compute scaling"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -28,6 +30,7 @@
     "#networksecurity",
     "#quic",
     "#devops",
-    "#awscommunity"
+    "#awscommunity",
+    "#visualeffects"
   ]
 }
