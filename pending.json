@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676833,
-  "topic": "Boosting workloads with the new EC2 M8a instances in Stockholm",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
-  "sourceObjectId": "ff90cded343a06b0b4c0e617861a501cd00400ce",
-  "postText": "𝐑𝐞𝐚𝐝𝐲 𝐟𝐨𝐫 𝟑𝟎% 𝐟𝐚𝐬𝐭𝐞𝐫 𝐜𝐨𝐦𝐩𝐮𝐭𝐞 𝐰𝐢𝐭𝐡𝐨𝐮𝐭 𝐛𝐫𝐞𝐚𝐤𝐢𝐧𝐠 𝐭𝐡𝐞 𝐛𝐚𝐧𝐤?\n\n- The 𝐌𝟖𝐚 generation brings 5th Gen AMD EPYC CPUs with up to 4.5 GHz boost, delivering up to 𝟑𝟎% 𝐡𝐢𝐠𝐡𝐞𝐫 𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 than its M7a predecessor.\n\n- For data-intensive applications, the 𝟒𝟓% 𝐢𝐧𝐜𝐫𝐞𝐚𝐬𝐞 𝐢𝐧 𝐦𝐞𝐦𝐨𝐫𝐲 𝐛𝐚𝐧𝐝𝐰𝐢𝐝𝐭𝐡 means lower latency for analytics, AI inference, and high-traffic web services.\n\n- In the 𝐄𝐮𝐫𝐨𝐩𝐞 (𝐒𝐭𝐨𝐜𝐤𝐬𝐭𝐨𝐜𝐤) 𝐑𝐞𝐠𝐢𝐨𝐧, the new instances keep your data sovereign while giving you the cost-efficiency of a 𝟏𝟗% 𝐛𝐞𝐭𝐭𝐞𝐫 𝐩𝐫𝐢𝐜𝐞-𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 ratio.\n\n- Our team at Maximyz Cloud routinely tunes workloads to extract every ounce of performance; with M8a we can redesign scaling strategies, shrink cluster sizes, and reduce overall spend.\n\n- Want to see a real-world migration plan? Visit https://maximyzcloud.com to explore how we can modernize your stack on the latest EC2 hardware.\n\nWhat performance gains could your most critical workload achieve with M8a?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awscommunity\n#ec2",
-  "imagePrompt": "**Visual concept:**  \n\nA sleek, photorealistic data center aisle in a modern AWS‑branded facility, lit with cool‑blue overhead LEDs. In the foreground, a close‑up view of an Amazon EC2 M8a server blade—metal chassis with the label “M8a” and visible AMD EPYC 5th‑Gen processor die (golden pins, heat‑sink fins) prominently displayed. Adjacent to the blade, a high‑speed DDR5 memory module with a subtle glowing data‑flow ribbon illustrating “+45% bandwidth.” Behind the blade, rows of identical servers recede into perspective, each stamped with a faint “Stockholm” tag, emphasizing the EU region. Soft light reflects off polished floor tiles, and a faint schematic overlay (transparent) shows a 30% performance boost arrow pointing from the M8a blade to a stylized workload graph. Color palette: deep navy, steel gray, accents of electric cyan and amber. Style: photorealistic technical illustration with cinematic lighting.",
-  "draftMessageId": 44
+  "status": "idle",
+  "telegramOffset": 827676835,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
