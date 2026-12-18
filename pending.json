@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676835,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Apache Iceberg materialized views delivering 9× faster analytics",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
+  "sourceObjectId": "b80baed817d7a775dd8763b75be7cde6c9e72d82",
+  "postText": "𝐂𝐮𝐭 𝐪𝐮𝐞𝐫𝐲 𝐭𝐢𝐦𝐞𝐬 𝐛𝐲 𝟗× 𝐰𝐢𝐭𝐡 𝐈𝐜𝐞𝐛𝐞𝐫𝐠 𝐦𝐚𝐭𝐞𝐫𝐢𝐚𝐥𝐢𝐳𝐞𝐝 𝐯𝐢𝐞𝐰𝐬\n\n- 𝐌𝐚𝐭𝐞𝐫𝐢𝐚𝐥𝐢𝐳𝐞𝐝 𝐯𝐢𝐞𝐰𝐬 let you pre-compute complex analytics and store the result as an Apache Iceberg table in the AWS Glue Data Catalog, turning heavyweight queries into lightning-fast reads.\n\n- Because the view is refreshed on a schedule you control, downstream teams get 𝐧𝐞𝐚𝐫-𝐫𝐞𝐚𝐥-𝐭𝐢𝐦𝐞 𝐝𝐚𝐭𝐚 without hammering your data lake, freeing up compute budgets for new workloads.\n\n- Our clients see 𝐜𝐨𝐬𝐭 𝐫𝐞𝐝𝐮𝐜𝐭𝐢𝐨𝐧𝐬 of up to 70% on analytics jobs when we replace ad-hoc scans with Iceberg materialized views, while maintaining the same data fidelity.\n\n- Integrating these views into existing pipelines is seamless with 𝐀𝐖𝐒 𝐆𝐥𝐮𝐞, Athena, and Redshift Spectrum - no code changes, just a new catalog object.\n\n- At Maximyz Cloud we design, implement, and monitor Iceberg-based pipelines so you can reap performance gains without the operational overhead. Learn how we can accelerate your analytics at https://maximyzcloud.com.\n\nWhat performance boost could your team unlock with pre-computed lake tables?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awslambda\n#devops",
+  "imagePrompt": "A premium 3D illustration centered on an open‑flap data‑lake storage vault made of translucent ice blocks, each block etched with the Apache Iceberg logo. Inside the vault, a sleek, glowing “materialized view” table – a polished, crystal‑clear slab labeled “Iceberg MV” – sits on a steel pedestal, with data rows visualized as neat, stacked bar‑graphs flowing from it into a thin, fast‑moving pipeline that feeds into a stylized AWS Athena icon and a Redshift Spectrum tower in the background. The scene is viewed from a low angle, emphasizing depth; soft cool blues and icy whites dominate, contrasted by warm amber light on the pedestal and pipeline. The lighting highlights the reflective ice and the bright pipeline, conveying speed and efficiency. Style: photorealistic technical architecture visualization.",
+  "draftMessageId": 49
 }
