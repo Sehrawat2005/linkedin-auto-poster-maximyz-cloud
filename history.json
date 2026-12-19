@@ -9,7 +9,8 @@
     "98cce0ff4480d2a384956de58edcffa4555c39c3",
     "6f50513d76f0053e4d8dad78018353dc4071eda8",
     "ff90cded343a06b0b4c0e617861a501cd00400ce",
-    "b80baed817d7a775dd8763b75be7cde6c9e72d82"
+    "b80baed817d7a775dd8763b75be7cde6c9e72d82",
+    "60823cb0a471f6edd060c18eec318bb570f77800"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -21,7 +22,8 @@
     "Policy‑Based Routing on AWS Transit Gateway gives fine‑grained traffic control",
     "AWS Deadline Cloud adds multi‑region Service‑Managed Fleets for faster, global compute scaling",
     "Boosting workloads with the new EC2 M8a instances in Stockholm",
-    "Apache Iceberg materialized views delivering 9× faster analytics"
+    "Apache Iceberg materialized views delivering 9× faster analytics",
+    "Three‑active multi‑Region Aurora DSQL clustering expands global read/write reach"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -37,6 +39,7 @@
     "#awscommunity",
     "#visualeffects",
     "#ec2",
-    "#devops"
+    "#devops",
+    "#auroradsql"
   ]
 }

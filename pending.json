@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676836,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Three‑active multi‑Region Aurora DSQL clustering expands global read/write reach",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+  "sourceObjectId": "60823cb0a471f6edd060c18eec318bb570f77800",
+  "postText": "𝐑𝐞𝐚𝐝𝐲 𝐭𝐨 𝐰𝐫𝐢𝐭𝐞 𝐝𝐚𝐭𝐚 𝐞𝐯𝐞𝐫𝐲𝐰𝐡𝐞𝐫𝐞 𝐚𝐭 𝐨𝐧𝐜𝐞?\n\n- 𝐓𝐡𝐫𝐞𝐞-𝐚𝐜𝐭𝐢𝐯𝐞 𝐦𝐮𝐥𝐭𝐢-𝐑𝐞𝐠𝐢𝐨𝐧 peering lets Aurora DSQL serve fully writable endpoints in three separate AWS Regions, eliminating the traditional witness node limitation.\n\n- This architecture provides 𝐬𝐭𝐫𝐨𝐧𝐠 𝐜𝐨𝐧𝐬𝐢𝐬𝐭𝐞𝐧𝐜𝐲 across regions, so transactions are instantly visible whether your users are in North America, Europe, or APAC.\n\n- With full data copies in each region, latency-sensitive applications can route traffic locally, cutting response times and reducing cost-inefficient cross-region data transfer.\n\n- Our team at Maximyz Cloud can design and implement these multi-Region clusters, handling the networking, Terraform automation, and fail-over testing so you reap the performance gains without operational overhead.\n\n- Interested in a resilient global database that scales with your business? Learn how we tailor Aurora DSQL for your workloads at https://maximyzcloud.com.\n\nWhat global challenges could a three-active Aurora setup solve for you?\n\n#aws\n#cloudcomputing\n#awslambda\n#cloudarchitecture\n#devops\n#auroradsql",
+  "imagePrompt": "**Visual concept:**  \n\nA three‑panel isometric illustration of an AWS landscape showing three distinct AWS Region data‑center icons (each rendered as a realistic server‑rack silhouette beneath a stylized regional map outline: North America, Europe, APAC). In each region, a glowing, sealed Aurora DSQL cluster is depicted as a transparent cylinder containing a replica of the same database schema diagram (tables and relationships) – the cylinders are connected by thin, bidirectional fiber‑optic lines that curve over a globe, highlighting active‑active peering. Near each cylinder, a set of small application‑server icons route traffic locally, with arrows pointing to the nearest Aurora cylinder, illustrating low‑latency read/write paths. The perspective is slightly angled top‑down, giving depth to the three regions while keeping them visually linked. Lighting is cool‑blue with soft amber highlights on the Aurora cylinders to convey active data flow. Color palette: AWS brand blues and whites, regional accent greens (NA), oranges (EU), and teal (APAC). Style: premium 3D isometric technology illustration with photorealistic server racks and sleek semi‑transparent data‑cluster cylinders.",
+  "draftMessageId": 54
 }
