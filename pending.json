@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676837,
-  "topic": "EC2 G7 instances now in AWS GovCloud (US-West) – AI inference boost for regulated workloads",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon EC2 G7 instances now available in AWS GovCloud (US-West) Region",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-govcloud-west/",
-  "sourceObjectId": "ab0b3782207eb8004c8e08d87337886dfb379000",
-  "postText": "𝐀𝐈 𝐰𝐨𝐫𝐤𝐥𝐨𝐚𝐝𝐬 𝐢𝐧 𝐆𝐨𝐯𝐂𝐥𝐨𝐮𝐝 𝐣𝐮𝐬𝐭 𝐠𝐨𝐭 𝐚 𝐭𝐮𝐫𝐛𝐨 𝐛𝐨𝐨𝐬𝐭\n\n- 𝐆𝟕 𝐢𝐧𝐬𝐭𝐚𝐧𝐜𝐞𝐬 bring up to 4.6x faster AI inference than previous generation, letting regulated firms run complex models in-place.\n- Powered by NVIDIA RTX PRO 4500 Blackwell GPUs, they also deliver 2.1x graphics performance, opening doors for high-fidelity visual analytics on sensitive data.\n- Being available in 𝐀𝐖𝐒 𝐆𝐨𝐯𝐂𝐥𝐨𝐮𝐝 (𝐔𝐒-𝐖𝐞𝐬𝐭) means you can keep data compliant while cutting compute time, reducing total cost of ownership.\n- Our team at Maximyz Cloud helps you migrate or refactor workloads to leverage G7, ensuring security controls stay intact and performance metrics are validated.\n- Learn how we can architect a secure, high-throughput AI pipeline in GovCloud at https://maximyzcloud.com.\n\nReady to accelerate your regulated AI projects?\n\n#aws\n#cloudcomputing\n#ec2\n#cloudnative\n#awslambda\n#devops",
-  "imagePrompt": "A premium 3D illustration centered on an AWS EC2 G7 instance rack in a secure data‑center aisle. The foreground shows a sleek server blade with the label “G7” and a visible NVIDIA RTX PRO 4500 Blackwell GPU card, its heat‑sink and fan rendered in metallic detail, glowing faintly to suggest AI power. Behind it, a transparent “GovCloud” vault door with a federal seal icon is slightly ajar, revealing rows of identical G7 blades, emphasizing regulated‑environment compliance. The perspective is low‑angle, looking up the aisle, with soft rim lighting highlighting the GPU and a cool‑blue‑gray palette punctuated by electric‑blue data streams flowing between the racks, conveying accelerated inference. Style: photorealistic technical architecture visualization.",
-  "draftMessageId": 59
+  "status": "idle",
+  "telegramOffset": 827676838,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
