@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676838,
-  "topic": "AI inference power expands with new EC2 G7 instances in Israel, Korea, and Canada",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon EC2 G7 instances now available in additional Regions",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-g7-additional-regions/",
-  "sourceObjectId": "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
-  "postText": "𝐑𝐞𝐚𝐝𝐲 𝐭𝐨 𝐬𝐮𝐩𝐞𝐫𝐜𝐡𝐚𝐫𝐠𝐞 𝐀𝐈 𝐰𝐨𝐫𝐤𝐥𝐨𝐚𝐝𝐬 𝐢𝐧 𝐧𝐞𝐰 𝐫𝐞𝐠𝐢𝐨𝐧𝐬?\n\n- 𝐆𝟕 𝐢𝐧𝐬𝐭𝐚𝐧𝐜𝐞𝐬 with NVIDIA RTX PRO 4500 GPUs are now live in AWS Israel, Seoul, Tokyo, and Canada Central, delivering up to 4.6× faster inference than G6.\n\n- For customers with latency-sensitive models, hosting inference close to end-users cuts round-trip time and reduces data-transfer costs.\n\n- The upgraded 𝐠𝐫𝐚𝐩𝐡𝐢𝐜𝐬 𝐩𝐞𝐫𝐟𝐨𝐫𝐦𝐚𝐧𝐜𝐞 (2.1× over G6) enables more complex visual AI, from real-time video analytics to generative media, without over-provisioning.\n\n- Our team at Maximyz Cloud can help you migrate existing workloads or architect new solutions to take full advantage of these regional G7 nodes, ensuring compliance with data-residency rules.\n\n- Want to see the performance lift in your own use case? Learn how we design, deploy, and optimize AI pipelines on the latest AWS hardware at https://maximyzcloud.com.\n\nWhat AI challenge would you solve with a 4-plus-times speed boost?\n\n#aws\n#cloudcomputing\n#ec2\n#cloudnative\n#devops\n#ai",
-  "imagePrompt": "**Visual concept:**  \n\nA photorealistic, cinematic data center aisle rendered in sleek, cool‑metal tones. In the foreground, a rack unit is open, revealing a stack of three NVIDIA RTX PRO 4500 GPU boards mounted on an AWS EC2 G7 server motherboard, each board’s distinctive black heatsink and bright LED “RTX” logo clearly visible. Beside the rack, a stylized world map wall shows faint outlines of Israel, South Korea (Seoul), and Canada, each highlighted with a soft teal glow and a thin line connecting to the rack, indicating regional deployment. The perspective is slightly low‑angle, drawing the eye toward the illuminated GPUs, with subtle rim lighting emphasizing the metal surfaces. Ambient overhead lighting casts a gentle blue‑white wash, reinforcing a high‑performance, enterprise‑grade atmosphere. Color palette: deep charcoal, steel gray, RTX‑green accents, teal region highlights, and cool blue ambient light. Style: premium 3D photorealistic illustration.",
-  "draftMessageId": 64
+  "status": "idle",
+  "telegramOffset": 827676839,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
