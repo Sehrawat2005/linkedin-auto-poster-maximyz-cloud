@@ -11,7 +11,8 @@
     "ff90cded343a06b0b4c0e617861a501cd00400ce",
     "b80baed817d7a775dd8763b75be7cde6c9e72d82",
     "60823cb0a471f6edd060c18eec318bb570f77800",
-    "ab0b3782207eb8004c8e08d87337886dfb379000"
+    "ab0b3782207eb8004c8e08d87337886dfb379000",
+    "7bee7cd5ef42bfe0f7db8d10578991b492e94f36"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -25,7 +26,8 @@
     "Boosting workloads with the new EC2 M8a instances in Stockholm",
     "Apache Iceberg materialized views delivering 9× faster analytics",
     "Three‑active multi‑Region Aurora DSQL clustering expands global read/write reach",
-    "EC2 G7 instances now in AWS GovCloud (US-West) – AI inference boost for regulated workloads"
+    "EC2 G7 instances now in AWS GovCloud (US-West) – AI inference boost for regulated workloads",
+    "AI inference power expands with new EC2 G7 instances in Israel, Korea, and Canada"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -43,6 +45,7 @@
     "#ec2",
     "#devops",
     "#auroradsql",
-    "#devops"
+    "#devops",
+    "#ai"
   ]
 }
