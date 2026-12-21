@@ -4,6 +4,7 @@ const { generateScenePrompt } = require("./generateImage");
 const { getBrandedImageBuffer, extractHeadline } = require("./brandImage");
 const { sendMessage, sendPhotoBuffer } = require("./telegram");
 const { ensureWebsiteLink } = require("./websiteLink");
+const { ensureHashtags } = require("./hashtagPool");
 const { applyBoldMarkers } = require("./boldText");
 
 const PENDING_PATH = path.join(__dirname, "..", "pending.json");
@@ -21,7 +22,7 @@ function sleep(ms) {
 // unicode arrow/non-breaking-hyphen that renders as a stray glyph (reported as a
 // stray "n") on some Telegram clients/fonts. Normalize all of this away here, the
 // single choke point every draft passes through before being sent or published.
-function sanitizePostText(text) {
+function sanitizePostText(text, category, usedHashtags) {
   const cleaned = text
     .replace(/\\r\\n|\\n/g, "\n")
     .replace(/\\t/g, " ")
@@ -29,9 +30,9 @@ function sanitizePostText(text) {
     .replace(/[‑–—]/g, "-"); // non-breaking hyphen / en/em dash -> plain hyphen
 
   // Converts the model's **headline/keyword** markers into real bold Unicode
-  // text (see boldText.js) - applied last, after the website-link guarantee,
-  // since the CTA line it may insert never contains bold markers anyway.
-  return applyBoldMarkers(ensureWebsiteLink(cleaned));
+  // text (see boldText.js) - applied last, after the website-link and hashtag
+  // guarantees, since neither of those ever inserts bold markers itself.
+  return applyBoldMarkers(ensureHashtags(ensureWebsiteLink(cleaned), category, usedHashtags));
 }
 
 // Pollinations occasionally rate-limits (503/400 "failed to get HTTP URL
@@ -67,8 +68,9 @@ async function sendDraftForReview({
   pending,
   groqKey,
   pollinationsKey,
+  usedHashtags,
 }) {
-  postText = sanitizePostText(postText);
+  postText = sanitizePostText(postText, category, usedHashtags);
 
   // pending.json gets committed to the (public) repo by the bot after every
   // run, so the API key must NEVER end up in a persisted field - only the

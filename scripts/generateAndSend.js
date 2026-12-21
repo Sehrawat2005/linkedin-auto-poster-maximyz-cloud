@@ -65,8 +65,20 @@ async function generateDiscoveryDraft({ groqKey, pollinationsKey, botToken, chat
     console.log(`Case-study topic (${industry}): "${result.topic}"`);
   }
 
-  await sendDraftForReview({ ...result, source: "discovery", botToken, chatId, pending, groqKey, pollinationsKey });
-  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, industry: result.industry, postText: result.postText });
+  await sendDraftForReview({
+    ...result,
+    source: "discovery",
+    botToken,
+    chatId,
+    pending,
+    groqKey,
+    pollinationsKey,
+    usedHashtags: history.usedHashtags || [],
+  });
+  // pending.postText is the final sanitized text (bold applied, website link
+  // and hashtags guaranteed) - using that instead of result.postText ensures
+  // any fallback hashtags ensureHashtags() had to add still get recorded.
+  recordHistory({ topic: result.topic, sourceObjectId: result.sourceObjectId, industry: result.industry, postText: pending.postText });
 }
 
 async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, chatId, pending }) {
@@ -88,9 +100,10 @@ async function generateCustomDraft({ topic, groqKey, pollinationsKey, botToken, 
     pending,
     groqKey,
     pollinationsKey,
+    usedHashtags: history.usedHashtags || [],
   });
 
-  recordHistory({ topic, sourceObjectId: null, postText });
+  recordHistory({ topic, sourceObjectId: null, postText: pending.postText });
 }
 
 async function main() {

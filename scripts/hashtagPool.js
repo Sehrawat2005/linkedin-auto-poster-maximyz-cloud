@@ -80,4 +80,31 @@ function formatAllPoolsForPrompt() {
     .join("\n");
 }
 
-module.exports = { HASHTAG_POOLS, formatPoolForCategory, formatAllPoolsForPrompt };
+function pickFallbackHashtags(category, usedHashtags = [], broadCount = 3, nicheCount = 3) {
+  const pool = HASHTAG_POOLS[category] || HASHTAG_POOLS.AWS;
+  const used = new Set(usedHashtags.map((h) => h.replace(/^#/, "").toLowerCase()));
+
+  function pick(list, count) {
+    const fresh = list.filter((h) => !used.has(h));
+    const source = fresh.length >= count ? fresh : list;
+    return [...source].sort(() => Math.random() - 0.5).slice(0, count);
+  }
+
+  return [
+    ...pick(pool.broad, Math.min(broadCount, pool.broad.length)),
+    ...pick(pool.niche, Math.min(nicheCount, pool.niche.length)),
+  ];
+}
+
+// The model is asked to add hashtags, but this is the guarantee - every post
+// that goes out carries them regardless of whether it remembered (mirrors
+// ensureWebsiteLink's pattern in websiteLink.js).
+function ensureHashtags(postText, category, usedHashtags = []) {
+  if (/(^|\n)\s*#\w/.test(postText)) return postText;
+  const tags = pickFallbackHashtags(category, usedHashtags)
+    .map((h) => `#${h}`)
+    .join("\n");
+  return `${postText}\n\n${tags}`;
+}
+
+module.exports = { HASHTAG_POOLS, formatPoolForCategory, formatAllPoolsForPrompt, ensureHashtags };
