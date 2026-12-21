@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676839,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "AWS Clean Rooms adds 32‑vCPU PySpark workers for massive analytics",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS Clean Rooms supports larger worker types up to 32 vCPU for PySpark",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-clean-rooms-32-vcpu-worker-types-pyspark/",
+  "sourceObjectId": "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
+  "postText": "𝐑𝐞𝐚𝐝𝐲 𝐭𝐨 𝐜𝐫𝐮𝐧𝐜𝐡 𝐩𝐞𝐭𝐚𝐛𝐲𝐭𝐞𝐬 𝐢𝐧 𝐦𝐢𝐧𝐮𝐭𝐞𝐬?\n\n- 𝐂𝐥𝐞𝐚𝐧 𝐑𝐨𝐨𝐦𝐬 now supports 𝟑𝟐 𝐯𝐂𝐏𝐔 workers with 244 GB memory, doubling the compute power available for PySpark analyses.\n\n- Larger workers mean faster query runtimes on complex, multi-stage joins, letting marketers and data scientists iterate on audience insights without costly job fragmentation.\n\n- Cost efficiency improves as you can finish workloads with fewer job submissions, reducing overall runtime and S3 read/write operations.\n\n- For enterprises with strict data-privacy mandates, Clean Rooms still enforces isolated data sharing while giving the performance needed for real-time campaign optimization.\n\n- At Maximyz Cloud we design and tune Clean Rooms pipelines, ensuring you harness these new worker sizes safely and at scale. Learn how we can accelerate your analytics at https://maximyzcloud.com.\n\nWhat’s the biggest data challenge you’ve faced in a privacy-first environment?",
+  "imagePrompt": "A sleek, isometric data‑center scene centered on a towering AWS Clean Rooms server rack. The rack’s front panel displays three large, glowing “32 vCPU” metal blades—each blade shaped like a real processor with visible 32 tiny cores highlighted in electric blue, and a label “PySpark Worker” etched beside them. Beside the rack, an open S3 bucket icon spills out rows of translucent data files that flow into the processor blades, turning into bright spark‑like vectors that converge into a single, fast‑moving arrow labeled “real‑time campaign optimization.” The background shows a muted, dark‑gray server room with subtle ambient lighting; soft teal and amber accent lights highlight the clean‑room rack, emphasizing isolation. Color palette: deep slate, electric blue, teal, amber, and metallic silver. Style: premium 3D isometric illustration with realistic textures and precise technical detailing.",
+  "draftMessageId": 69
 }
