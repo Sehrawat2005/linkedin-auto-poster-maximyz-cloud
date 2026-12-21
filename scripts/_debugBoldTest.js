@@ -28,48 +28,18 @@ async function createDraft(accessToken, authorUrn, text) {
   return res.headers.get("x-restli-id");
 }
 
-async function fetchPost(accessToken, postId) {
-  const res = await fetch(`https://api.linkedin.com/rest/posts/${encodeURIComponent(postId)}`, {
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      "X-Restli-Protocol-Version": "2.0.0",
-      "LinkedIn-Version": LINKEDIN_VERSION,
-    },
-  });
-  const body = await res.text();
-  if (!res.ok) throw new Error(`Fetch failed: ${res.status} ${body}`);
-  return JSON.parse(body);
-}
-
-async function deletePost(accessToken, postId) {
-  const res = await fetch(`https://api.linkedin.com/rest/posts/${encodeURIComponent(postId)}`, {
-    method: "DELETE",
-    headers: {
-      Authorization: `Bearer ${accessToken}`,
-      "X-Restli-Protocol-Version": "2.0.0",
-      "LinkedIn-Version": LINKEDIN_VERSION,
-    },
-  });
-  console.log(`  delete status: ${res.status}`);
-}
-
 async function runCase(label, accessToken, authorUrn, text) {
   console.log(`\n=== ${label} ===`);
   console.log("--- input ---");
   console.log(text);
   console.log(`--- input length (JS UTF-16 units): ${text.length} ---`);
 
-  const postId = await createDraft(accessToken, authorUrn, text);
-  console.log(`created: ${postId}`);
-
-  const fetched = await fetchPost(accessToken, postId);
-  const storedText = fetched.commentary;
-  console.log("--- stored commentary (as returned by GET) ---");
-  console.log(storedText);
-  console.log(`--- stored length: ${storedText ? storedText.length : "N/A"} ---`);
-  console.log(`--- MATCHES INPUT EXACTLY: ${storedText === text} ---`);
-
-  await deletePost(accessToken, postId);
+  try {
+    const postId = await createDraft(accessToken, authorUrn, text);
+    console.log(`created (check this in LinkedIn page admin > Posts > Drafts): ${postId}`);
+  } catch (err) {
+    console.error(`  create failed: ${err.message}`);
+  }
 }
 
 async function main() {
