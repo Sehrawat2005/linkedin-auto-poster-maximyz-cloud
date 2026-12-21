@@ -21,16 +21,16 @@ function toBoldUnicode(str) {
 
 // The model marks the headline and key phrases with **double asterisks** in its
 // raw output - this is the one place every draft passes through before being
-// sent or published, so the markers never leak out as literal asterisks.
+// sent or published, converting those spans to real bold Unicode and stripping
+// the markers so none ever leak out as literal asterisks.
 //
-// This used to convert the marked spans to bold Unicode (Mathematical
-// Alphanumeric Symbols, U+1D400+). That block is outside the Basic
-// Multilingual Plane (each character is a UTF-16 surrogate pair), and
-// LinkedIn's post renderer/storage does not handle it reliably - it caused
-// live posts on both the personal and company pages to get cut off partway
-// through. Markers are now just stripped, leaving plain text.
+// A diagnostic (drafts created directly via the LinkedIn API with this exact
+// bold+hashtag pattern, inspected in page admin) confirmed the bold Unicode
+// itself is not corrupted or truncated by LinkedIn. The "half posted" post
+// was LinkedIn's normal "...see more" feed collapse on a long post, not data
+// loss - the full text was there all along, just collapsed in the preview.
 function applyBoldMarkers(text) {
-  return text.replace(/\*\*(.+?)\*\*/g, "$1");
+  return text.replace(/\*\*(.+?)\*\*/g, (_, inner) => toBoldUnicode(inner));
 }
 
 // Inverse of toBoldUnicode - needed when something downstream (the image text
