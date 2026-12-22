@@ -13,7 +13,8 @@
     "60823cb0a471f6edd060c18eec318bb570f77800",
     "ab0b3782207eb8004c8e08d87337886dfb379000",
     "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
-    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb"
+    "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
+    "5e4d1ba2535a2056f8f8288955668ec9b371d4ab"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -29,7 +30,8 @@
     "Three‑active multi‑Region Aurora DSQL clustering expands global read/write reach",
     "EC2 G7 instances now in AWS GovCloud (US-West) – AI inference boost for regulated workloads",
     "AI inference power expands with new EC2 G7 instances in Israel, Korea, and Canada",
-    "AWS Clean Rooms adds 32‑vCPU PySpark workers for massive analytics"
+    "AWS Clean Rooms adds 32‑vCPU PySpark workers for massive analytics",
+    "Claude models now on Bedrock GovCloud – enterprise‑grade AI in regulated regions"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -48,6 +50,7 @@
     "#devops",
     "#auroradsql",
     "#devops",
-    "#ai"
+    "#ai",
+    "#awslambda"
   ]
 }

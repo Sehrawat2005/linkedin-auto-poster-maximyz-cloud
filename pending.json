@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676840,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Claude models now on Bedrock GovCloud – enterprise‑grade AI in regulated regions",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Claude Sonnet 5.6 and Claude Opus 5.6 are now available on Amazon Bedrock in AWS GovCloud (US)",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/claude-sonnet-opus-5-6-govcloud/",
+  "sourceObjectId": "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
+  "postText": "𝐀𝐈 𝐩𝐨𝐰𝐞𝐫 𝐧𝐨𝐰 𝐦𝐞𝐞𝐭𝐬 𝐅𝐞𝐝-𝐥𝐞𝐯𝐞𝐥 𝐜𝐨𝐦𝐩𝐥𝐢𝐚𝐧𝐜𝐞\n\n- 𝐂𝐥𝐚𝐮𝐝𝐞 𝐒𝐨𝐧𝐧𝐞𝐭 𝟓.𝟔 and 𝐂𝐥𝐚𝐮𝐝𝐞 𝐎𝐩𝐮𝐬 𝟓.𝟔 are officially available on Amazon Bedrock in AWS GovCloud (US-East and US-West), giving regulated customers a ready-made, high-performing foundation model.\n\n- These models excel at everyday coding and complex professional tasks, letting finance, health-care, and government teams run sophisticated prompts without building their own AI stack.\n\n- Because they run inside GovCloud, data never leaves the isolated, FedRAMP-authorized environment, satisfying strict data-sovereignty and audit requirements.\n\n- Our engineers at Maximyz Cloud can integrate these Claude models into your existing 𝐬𝐞𝐫𝐯𝐞𝐫𝐥𝐞𝐬𝐬 or 𝐜𝐨𝐧𝐭𝐚𝐢𝐧𝐞𝐫𝐢𝐳𝐞𝐝 workloads, adding AI-driven insights while keeping compliance front-and-center.\n\n- Want to see a proof-of-concept that respects your security policies? Reach out to learn how we accelerate AI adoption on Bedrock GovCloud at https://maximyzcloud.com.\n\nWhat compliance challenges could AI solve for your organization today?\n\n#cloud\n#cloudcomputing\n#aws\n#cloudnative\n#awscommunity\n#awslambda",
+  "imagePrompt": "A sleek, isometric illustration of an AWS GovCloud data center rack glowing with a subtle amber hue. In the foreground, a stylized Anthropic Claude “brain” model—represented by a transparent, layered neural‑network mesh—sits inside a sealed, metallic enclosure labeled “FedRAMP‑authorized”. Thin data‑flow lines (golden arrows) travel from the Claude enclosure into adjacent server blades, while a small shield icon hovers over the rack, denoting compliance. The perspective is angled 30° above, showing depth of the rack and enclosure. Lighting is cool‑blue ambient with focused amber highlights on the Claude unit, reinforcing security and high performance. Color palette: deep navy, slate gray, amber, and gold accents. Artistic style: premium 3D isometric technology illustration with crisp details and subtle reflections.",
+  "draftMessageId": 74
 }
