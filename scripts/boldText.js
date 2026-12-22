@@ -21,16 +21,18 @@ function toBoldUnicode(str) {
 
 // The model marks the headline and key phrases with **double asterisks** in its
 // raw output - this is the one place every draft passes through before being
-// sent or published, converting those spans to real bold Unicode and stripping
-// the markers so none ever leak out as literal asterisks.
+// sent or published.
 //
-// A diagnostic (drafts created directly via the LinkedIn API with this exact
-// bold+hashtag pattern, inspected in page admin) confirmed the bold Unicode
-// itself is not corrupted or truncated by LinkedIn. The "half posted" post
-// was LinkedIn's normal "...see more" feed collapse on a long post, not data
-// loss - the full text was there all along, just collapsed in the preview.
+// Bold Unicode is NOT used here. Two live posts on the Maximyz Cloud company
+// Page cut off mid-sentence around the ~140-character feed-preview mark with
+// no "...see more" link at all - the text was intact in page-admin draft view
+// (confirmed via API diagnostic), so storage is fine, but LinkedIn's Company
+// Page feed card fails to render its usual "...see more" expander when bold
+// Unicode sits in that preview window, silently hard-cutting the post instead.
+// The personal-profile feed card does not have this bug (confirmed working
+// there), so this strip-only behavior is specific to this (company) repo.
 function applyBoldMarkers(text) {
-  return text.replace(/\*\*(.+?)\*\*/g, (_, inner) => toBoldUnicode(inner));
+  return text.replace(/\*\*(.+?)\*\*/g, "$1");
 }
 
 // Inverse of toBoldUnicode - needed when something downstream (the image text
