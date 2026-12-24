@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676842,
-  "topic": "Multi‑party approval for primary email changes in AWS Organizations",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS Organizations now protects primary email with multi-party approval",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
-  "sourceObjectId": "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
-  "postText": "Can a single compromised credential still hijack your AWS org?\n\n- With the new multi-party approval, changing the primary email now requires approvals from multiple trusted identities, closing a critical security gap.\n\n- This protects against ransomware or insider threats that target the root user, ensuring no single key can redirect billing or access.\n\n- Implementation is simple: define approvers via IAM roles or users, and any email change triggers an approval workflow directly in AWS Organizations.\n\n- For enterprises with strict governance, this aligns with audit requirements and reduces risk without adding third-party tools.\n\n- At Maximyz Cloud we help you configure these controls and integrate them with your existing identity governance, so you can focus on innovation while we secure the foundation. Learn more at https://maximyzcloud.com.\n\nHow are you tightening org-level security today?\n\n#aws\n#cloud\n#cloudcomputing\n#infrastructureascode\n#cloudarchitecture\n#cloudnative",
-  "imagePrompt": "A sleek, isometric illustration of an AWS Organizations console screen floating in front of a stylized server rack. The console shows a “Primary Email Change” dialog with three distinct IAM role icons (each a small shield‑topped badge) arranged in a horizontal approval chain, each bearing a checkmark. A red warning triangle with a cracked key icon hovers over a lone root‑user badge that is locked out, emphasizing “no single key”. Light streams from above, casting soft shadows on the rack’s metal panels, while subtle blue‑green AWS branding accents the UI elements. Color palette: deep slate gray, AWS orange, muted teal, and crisp white highlights. Style: modern isometric technology illustration with clean lines and subtle depth.",
-  "draftMessageId": 79
+  "status": "idle",
+  "telegramOffset": 827676843,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
