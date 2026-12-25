@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676843,
-  "topic": "Introducing EC2 M8a instances – 30% higher performance and better price‑performance in Europe (London)",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon EC2 M8a instances now available in the Europe (London) Region",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
-  "sourceObjectId": "b38fa64e2ce6e84774f4887c325b92367b1ef378",
-  "postText": "30% more compute power for the same spend?\n\n- The new EC2 M8a instances, now in the Europe (London) Region, run on 5th Gen AMD EPYC CPUs with up to 4.5 GHz boost, delivering up to 30% higher performance than M7a.\n\n- For workloads that balance CPU, memory and networking - such as mid-size databases, analytics pipelines, and web-scale applications - the 19% better price-performance translates to real cost savings.\n\n- Memory bandwidth jumps 45%, meaning data-intensive tasks like real-time processing or in-memory caches finish faster, freeing capacity for additional users.\n\n- Our team at Maximyz Cloud can help you evaluate existing workloads, run proof-of-concepts, and migrate to M8a with zero downtime, ensuring you capture the performance boost immediately.\n\n- Ready to modernize your stack? Learn how we design, automate, and optimize AWS environments at https://maximyzcloud.com.\n\nWhat performance gains could your applications see with M8a?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#ec2\n#awscertified",
-  "imagePrompt": "Main subject: A sleek, silver AMD EPYC 5th‑Gen processor die, rendered in high‑detail 3D, with its pins fanned out into a stylized data‑flow tunnel.  \n\nEnvironment: The tunnel morphs into a transparent, rectangular EC2 instance “brick” (labeled only with the alphanumeric “m8a.large” etched subtly) that sits on a minimalist server rack silhouette in the background, hinting at the AWS London region with a faint Union Jack flag pattern on the rack’s side panel.  \n\nComposition & perspective: Low‑angle, slightly off‑center view looking up at the processor, guiding the eye along the data tunnel into the EC2 brick, which recedes toward the back‑right corner, creating depth.  \n\nLighting & atmosphere: Cool‑blue rim lighting highlights the processor’s edges, warm amber glows from the data tunnel, and soft ambient light reflects off the rack, conveying high performance and efficiency.  \n\nColor palette: Metallic silvers and gunmetal for the CPU, deep navy and electric cyan for the tunnel, muted slate gray for the rack, with accents of amber and subtle Union Jack reds.  \n\nArtistic style: Premium photorealistic 3D illustration with cinematic lighting, emphasizing tangible hardware and the specific EC2 M8a instance.",
-  "draftMessageId": 85
+  "status": "idle",
+  "telegramOffset": 827676844,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
