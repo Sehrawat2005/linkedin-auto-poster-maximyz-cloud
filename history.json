@@ -15,7 +15,8 @@
     "7bee7cd5ef42bfe0f7db8d10578991b492e94f36",
     "003dd78ce5baa56ab851ea19f19a0b31b4d0fddb",
     "5e4d1ba2535a2056f8f8288955668ec9b371d4ab",
-    "171e0a621ee8429c126eedc06d0de2cf8e3bb628"
+    "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
+    "b38fa64e2ce6e84774f4887c325b92367b1ef378"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -33,7 +34,8 @@
     "AI inference power expands with new EC2 G7 instances in Israel, Korea, and Canada",
     "AWS Clean Rooms adds 32‑vCPU PySpark workers for massive analytics",
     "Claude models now on Bedrock GovCloud – enterprise‑grade AI in regulated regions",
-    "Multi‑party approval for primary email changes in AWS Organizations"
+    "Multi‑party approval for primary email changes in AWS Organizations",
+    "Introducing EC2 M8a instances – 30% higher performance and better price‑performance in Europe (London)"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -54,6 +56,7 @@
     "#devops",
     "#ai",
     "#awslambda",
-    "#cloudnative"
+    "#cloudnative",
+    "#awscertified"
   ]
 }
