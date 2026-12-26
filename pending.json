@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676844,
-  "topic": "Graviton5‑powered M9g instances bring up to 25% performance boost for memory‑intensive workloads",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon EC2 M9g instances are now available in additional regions",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m9g-instances-additional-regions/",
-  "sourceObjectId": "cbc3ad4aa61d0980e22dd0417ee9062853271c7c",
-  "postText": "Boost your workloads with 25% faster memory performance\n\n- M9g instances powered by the new Graviton5 CPU are now in Europe (Stockholm, London, Paris), delivering the best price-performance for memory-heavy applications.\n\n- For databases, analytics, and AI inference that strain RAM, the extra compute headroom means lower latency and higher throughput without extra cost.\n\n- Existing workloads can be migrated with minimal refactoring; our team at Maximyz Cloud helps you size, test, and transition to M9g to capture immediate savings.\n\n- Combining Graviton5 with our expertise in cloud-native architecture ensures you stay ahead of the competition while keeping operational expenses in check.\n\n- Ready to see real cost reductions? Learn how we can accelerate your migration at https://maximyzcloud.com.\n\nWhat memory-intensive challenge could you solve faster with Graviton5?\n\n#amazonwebservices\n#aws\n#cloudcomputing\n#cloudarchitecture\n#awscertified\n#devops",
-  "imagePrompt": "Central message: Graviton5‑powered M9g instances deliver up to 25 % faster memory performance for heavy RAM workloads, offering superior price‑performance and easy migration.\n\nSpecific technology: AWS M9g EC2 instances built on the Graviton5 ARM‑based CPU, emphasizing the memory subsystem speed boost for databases, analytics and AI inference.\n\nVisual concept (scene description):\nA photorealistic, isometric data‑center rack where one server blade is highlighted. The highlighted blade features a transparent side panel revealing a detailed, glowing silicon CPU labeled “Graviton5” and an enlarged, stylized RAM module bank with animated light pulses flowing rapidly along the memory bus, symbolizing a 25 % speed increase. Adjacent blades show standard CPUs with slower, dimmer memory ribbons. The rack sits in a sleek, cool‑toned (deep blues and steel grays) environment with subtle reflections on the floor, and a faint overlay of a European map pinpointing Stockholm, London, and Paris. Lighting is focused on the Graviton5 blade, casting a bright, warm accent, while the rest remains ambient, highlighting the performance advantage.",
-  "draftMessageId": 90
+  "status": "idle",
+  "telegramOffset": 827676845,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
