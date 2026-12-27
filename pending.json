@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676845,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Microsoft SQL Server on Amazon RDS now supports latest cumulative updates and GDR releases",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+  "sourceObjectId": "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
+  "postText": "Stay current, stay secure: SQL Server on RDS just got a major upgrade\n\n- CU31+ and CU32 for SQL Server 2017/2019 are now available, letting you patch critical vulnerabilities instantly without downtime.\n\n- The new SQL Server 2022 CU28 support means you can leverage the latest performance optimizations and feature enhancements right after they’re released.\n\n- Automated patching in RDS reduces operational overhead, so your DBA team can focus on schema design instead of manual updates.\n\n- For businesses with compliance mandates, the quick rollout of GDR updates ensures you meet security baselines faster and avoid audit gaps.\n\n- Partnering with Maximyz Cloud means we’ll design your RDS architecture to take full advantage of these updates, handling version migrations smoothly and keeping your workloads resilient.\n\nReady to modernize your database strategy? Let’s discuss how these RDS improvements can tighten security and boost performance for your applications.\n\nLearn more about how Maximyz Cloud can help: https://maximyzcloud.com\n\n#aws\n#cloudcomputing\n#cloudnative\n#awslambda\n#infrastructureascode\n#devops",
+  "imagePrompt": "Main subject: A realistic Amazon RDS console screen floating in front of a sleek, semi‑transparent glass server rack that houses three physical Microsoft SQL Server “brick” appliances (metallic boxes stamped with the SQL Server logo). One box shows a glowing “CU31” badge, another “CU32”, and the third displays “2022 CU28”. Above the rack, a stylized, semi‑transparent shield icon with a check‑mark hovers, symbolizing security/compliance.  \n\nEnvironment: The rack sits in a modern data‑center aisle with muted gray floor tiles and soft blue‑white overhead lighting; faint rows of actual server cabinets recede into the background.  \n\nComposition & perspective: Isometric 3‑quarter view looking down slightly on the rack, the RDS console screen occupies the foreground centre, the SQL Server bricks line up inside the rack, and the shield hovers centrally above them, drawing the eye upward.  \n\nLighting & atmosphere: Cool, diffused LED lighting casts subtle reflections on the glass rack; the glowing badges and shield emit a soft amber‑gold light, emphasizing the “patch now” theme.  \n\nColor palette: Deep slate gray and matte black for the data‑center, Azure‑blue accents on the console, metallic silver for the SQL Server bricks, and amber/gold highlights on the CU badges and shield.  \n\nArtistic direction: Premium 3‑D illustration with photorealistic textures, crisp depth‑of‑field, and subtle motion blur on the floating console to convey immediacy of automated updates.",
+  "draftMessageId": 95
 }
