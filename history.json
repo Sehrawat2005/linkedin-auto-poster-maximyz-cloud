@@ -18,7 +18,8 @@
     "171e0a621ee8429c126eedc06d0de2cf8e3bb628",
     "b38fa64e2ce6e84774f4887c325b92367b1ef378",
     "cbc3ad4aa61d0980e22dd0417ee9062853271c7c",
-    "a808dc97fd94ec7c3af3055a4afdee1c671bdb72"
+    "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
+    "51076641"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -39,7 +40,8 @@
     "Multi‑party approval for primary email changes in AWS Organizations",
     "Introducing EC2 M8a instances – 30% higher performance and better price‑performance in Europe (London)",
     "Graviton5‑powered M9g instances bring up to 25% performance boost for memory‑intensive workloads",
-    "Microsoft SQL Server on Amazon RDS now supports latest cumulative updates and GDR releases"
+    "Microsoft SQL Server on Amazon RDS now supports latest cumulative updates and GDR releases",
+    "Impact of AWS IoT FleetWise pricing model on fleet telemetry costs"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -63,6 +65,7 @@
     "#cloudnative",
     "#awscertified",
     "#devops",
-    "#devops"
+    "#devops",
+    "#ec2"
   ]
 }
