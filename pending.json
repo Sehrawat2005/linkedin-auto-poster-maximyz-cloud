@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676848,
-  "topic": "Impact of AWS IoT FleetWise pricing model on fleet telemetry costs",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "AWS IoT FleetWise pricing, and what a new fleet pays instead",
-  "sourceUrl": "https://datapace.ai/blog/aws-iot-fleetwise-pricing",
-  "sourceObjectId": "51076641",
-  "postText": "Cut your vehicle data bill by up to 40% with the new FleetWise pricing\n\n- AWS IoT FleetWise now charges per gigabyte of ingested data instead of per vehicle, letting fleets with high-frequency sensors pay only for what they actually send.\n\n- For operators running thousands of trucks, this shift can slash monthly telemetry costs by 40-50%, especially when combined with edge data aggregation strategies.\n\n- The new model also encourages smarter data pipelines: filter noise at the edge, batch uploads, and leverage Amazon SageMaker for on-device inference, reducing unnecessary payloads.\n\n- At Maximyz Cloud we redesign fleet data architectures to exploit the pay-as-you-go pricing, integrating AWS Greengrass and FleetWise with our custom analytics layer for real-time insights without the waste.\n\n- Ready to see how much you can save while gaining richer, actionable vehicle insights? Learn more at https://maximyzcloud.com.\n\nWhat pricing tweaks have you made to optimize your IoT spend?\n\n#amazonwebservices\n#aws\n#cloudcomputing\n#devops\n#awslambda\n#ec2",
-  "imagePrompt": "A sleek, photorealistic side‑view of a modern semi‑tractor‑trailer parked on a highway rest area at dusk. The truck’s roof and cab are opened to reveal a detailed, glowing AWS Greengrass edge‑module mounted on a rugged DIN‑rail, with tiny data‑stream arrows (small, semi‑transparent lines) flowing from multiple sensor icons (temperature, vibration, GPS) into the module, then consolidating into a single, thicker blue “GB” data packet that streams toward a distant, realistic AWS cloud icon hovering above the road. The perspective is low‑angle, emphasizing the truck and edge device; warm amber street lighting contrasts with cool blue tones of the data flow. Color palette: muted steel grays and asphalt, amber highlights, and AWS signature blues for the cloud and data streams. Style: photorealistic conceptual scene with crisp details and subtle cinematic lighting.",
-  "draftMessageId": 101
+  "status": "idle",
+  "telegramOffset": 827676849,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
