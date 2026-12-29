@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676849,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Enhanced IoT security with P‑384 certificates for custom domains",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "AWS IoT Core now supports P-384 server certificates for custom domains",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+  "sourceObjectId": "6daf699d73de2267209addf588bd7c73e2f8f339",
+  "postText": "Your IoT devices just got a stronger shield\n\n- P-384 certificates add a higher-strength elliptic-curve algorithm to AWS IoT Core, making man-in-the-middle attacks far tougher.\n\n- Custom domains mean you can keep your brand URL while the ECDSA keys protect the TLS handshake, simplifying compliance audits for regulated sectors.\n\n- Migration is painless: upload your own P-384 cert to IoT Core and point your devices to the same domain they already use, no code changes required.\n\n- At Maximyz Cloud we integrate these certificates into our end-to-end IoT pipelines, handling key rotation and automated renewal so you stay secure without extra overhead.\n\n- Want to future-proof your fleet? Our team can assess your current IoT security posture and design a rollout plan that aligns with your roadmap.\n\nSecure your device connections today and let us show you how seamless it can be - learn more at https://maximyzcloud.com\n\n#aws\n#cloudcomputing\n#cloudnative\n#networksecurity\n#awscertified\n#iot",
+  "imagePrompt": "A hyper‑realistic 3D rendering of an industrial‑grade IoT gateway device (a rugged metal enclosure with Ethernet, cellular antenna, and status LEDs) sitting on a sleek workbench. The gateway’s front panel displays a glowing, detailed digital certificate badge showing “P‑384 ECDSA” with a lock icon. Emerging from the device is a tightly‑woven lattice of thin, luminescent fiber‑optic cables that connect to a stylized, branded custom domain URL rendered as a polished metal plaque (“iot.mybrand.com”) mounted on a nearby wall rack. In the background, a transparent holographic view of an AWS IoT Core cluster (real server racks with LED status lights) is visible, linked to the gateway by the fiber cables. The scene is lit with cool bluish‑white key lighting, emphasizing the certificate badge, while warm amber accents highlight the hardware. Color palette: metallic grays, deep navy blues, and electric cyan accents. Style: premium photorealistic 3D illustration with cinematic depth of field, focusing on the gateway and certificate badge as the focal point.",
+  "draftMessageId": 106
 }
