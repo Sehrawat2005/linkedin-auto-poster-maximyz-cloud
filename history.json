@@ -20,7 +20,8 @@
     "cbc3ad4aa61d0980e22dd0417ee9062853271c7c",
     "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
     "51076641",
-    "6daf699d73de2267209addf588bd7c73e2f8f339"
+    "6daf699d73de2267209addf588bd7c73e2f8f339",
+    "f940c5809bba6e4c72960f8955fc599bdeba4e89"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -43,7 +44,8 @@
     "Graviton5‑powered M9g instances bring up to 25% performance boost for memory‑intensive workloads",
     "Microsoft SQL Server on Amazon RDS now supports latest cumulative updates and GDR releases",
     "Impact of AWS IoT FleetWise pricing model on fleet telemetry costs",
-    "Enhanced IoT security with P‑384 certificates for custom domains"
+    "Enhanced IoT security with P‑384 certificates for custom domains",
+    "Organization‑wide AMI governance with EC2 Allowed AMIs"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -69,6 +71,7 @@
     "#devops",
     "#devops",
     "#ec2",
-    "#iot"
+    "#iot",
+    "#devops"
   ]
 }

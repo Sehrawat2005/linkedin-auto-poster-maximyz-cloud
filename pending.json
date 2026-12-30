@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676850,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Organization‑wide AMI governance with EC2 Allowed AMIs",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Amazon EC2 supports Organizations and OUs in Allowed AMIs",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/ec2-allowed-ami-org/",
+  "sourceObjectId": "f940c5809bba6e4c72960f8955fc599bdeba4e89",
+  "postText": "Stop managing endless AMI whitelist spreadsheets\n\n- With organization path stamping, every AMI automatically carries its OU identifier, letting you enforce policies from the top-down.\n\n- Allowed AMIs can now reference that path, so a single rule covers all accounts in an OU, cutting admin overhead dramatically.\n\n- This eliminates the risk of rogue images slipping through, because compliance checks happen at launch, not after the fact.\n\n- Our team at Maximyz Cloud helps you design the stamping configuration, integrate it with your CI/CD pipelines, and audit usage across the organization-so you reap the security benefits without re-architecting your workloads.\n\n- Ready to simplify AMI governance at scale? Learn how we can accelerate your rollout at https://maximyzcloud.com.\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awscertified\n#devops",
+  "imagePrompt": "**Visual Concept**\n\nA premium 3D illustration centered on an AWS EC2 instance depicted as a realistic, metallic server rack unit. The rack’s front panel displays a glowing, holographic label reading “org‑path: OU‑Marketing” stamped directly onto the physical AMI “disk” (a sleek, translucent SSD) inserted in the server. Surrounding the rack, a series of identical racks are linked by thin, illuminated data‑flow lines that converge into a single “Allowed AMIs” policy gate—a stylized, transparent shield icon hovering above the primary rack, showing a checkmark. In the background, a subtle blueprint‑style diagram of an AWS Organization hierarchy (root → OU → accounts) is etched onto a frosted glass wall, with the OU node highlighted. The scene is lit with cool blue‑white key lighting, casting soft reflections on the metal surfaces, while warm amber accents highlight the stamped label. Color palette: deep navy, steel gray, electric cyan, and amber highlights. Style: photorealistic technical architecture visualization, emphasizing concrete AWS hardware and policy elements without any abstract icons or text overlays.",
+  "draftMessageId": 111
 }
