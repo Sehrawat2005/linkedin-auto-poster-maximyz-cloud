@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
-  "telegramOffset": 827676851,
-  "topic": "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime",
-  "category": "AWS",
-  "source": "discovery",
-  "sourceTitle": "Amazon RDS Blue/Green Deployments now support changing database encryption with minimal downtime",
-  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-blue-green-encryption-changes/",
-  "sourceObjectId": "92ed7a0effe598505ef8e32632c4ce6615a06787",
-  "postText": "Switch your DB encryption in minutes, not months\n\n- Blue/Green Deployments let you spin up a parallel environment, test changes, then cut over instantly. Now you can also assign a different KMS key to the green stack.\n\n- Need to move from an AWS-managed key to a customer-managed one for compliance? Just launch the green environment with the new key and promote it-no prolonged outage.\n\n- Existing workloads stay online on the blue side while you validate performance and access controls on the green side, cutting the risk of a migration mishap.\n\n- Our team at Maximyz Cloud automates the whole process: IaC scripts create the green stack, run data sync, and orchestrate the switch, so you get zero-downtime encryption upgrades without manual juggling.\n\n- Curious how this fits your security roadmap? Learn more about our seamless RDS migration services at https://maximyzcloud.com.\n\nWhat encryption challenges are you facing today?\n\n#aws\n#cloudcomputing\n#cloudnative\n#infrastructureascode\n#awscertified\n#devops",
-  "imagePrompt": "A sleek isometric illustration of two side‑by‑side Amazon RDS database clusters in a data‑center rack: the “blue” cluster on the left rendered as a stack of realistic PostgreSQL‑style server nodes with a subtle blue glow, each labeled with a small “KMS‑AWS‑Managed” lock icon; the “green” cluster on the right identical in hardware but bathed in a soft green light, displaying a “KMS‑Customer‑Managed” key symbol on each node. A thin, glowing data‑flow arrow bridges the two stacks, illustrating live replication. In the foreground, an IaC script file (a terminal window with Terraform code) hovers above a gear, indicating automation. Overhead, subtle rack lighting casts a cool‑blue to teal gradient, emphasizing a modern, low‑downtime migration scene. Color palette: deep navy, electric blue, fresh green, muted steel gray. Style: premium 3D isometric technology illustration.",
-  "draftMessageId": 116
+  "status": "idle",
+  "telegramOffset": 827676852,
+  "topic": null,
+  "category": null,
+  "source": null,
+  "sourceTitle": null,
+  "sourceUrl": null,
+  "sourceObjectId": null,
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
