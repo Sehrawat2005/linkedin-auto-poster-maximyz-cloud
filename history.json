@@ -21,7 +21,8 @@
     "a808dc97fd94ec7c3af3055a4afdee1c671bdb72",
     "51076641",
     "6daf699d73de2267209addf588bd7c73e2f8f339",
-    "f940c5809bba6e4c72960f8955fc599bdeba4e89"
+    "f940c5809bba6e4c72960f8955fc599bdeba4e89",
+    "92ed7a0effe598505ef8e32632c4ce6615a06787"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -45,7 +46,8 @@
     "Microsoft SQL Server on Amazon RDS now supports latest cumulative updates and GDR releases",
     "Impact of AWS IoT FleetWise pricing model on fleet telemetry costs",
     "Enhanced IoT security with P‑384 certificates for custom domains",
-    "Organization‑wide AMI governance with EC2 Allowed AMIs"
+    "Organization‑wide AMI governance with EC2 Allowed AMIs",
+    "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -72,6 +74,7 @@
     "#devops",
     "#ec2",
     "#iot",
+    "#devops",
     "#devops"
   ]
 }
