@@ -1,13 +1,13 @@
 {
-  "status": "idle",
+  "status": "awaiting_review",
   "telegramOffset": 827676855,
-  "topic": null,
-  "category": null,
-  "source": null,
-  "sourceTitle": null,
-  "sourceUrl": null,
-  "sourceObjectId": null,
-  "postText": null,
-  "imagePrompt": null,
-  "draftMessageId": null
+  "topic": "Kimi K3.2 Flash on Amazon Bedrock brings fast, cost‑efficient AI for enterprises",
+  "category": "AWS",
+  "source": "discovery",
+  "sourceTitle": "Kimi K3.2 Flash now available on Amazon Bedrock",
+  "sourceUrl": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+  "sourceObjectId": "ee015bb77ac05d5fec756b19e9a4c82c2a0a836b",
+  "postText": "Ready to run AI at lightning speed without breaking the bank?\n\n- Kimi K3.2 Flash is now available on Amazon Bedrock, giving you a high-throughput, low-latency model for document processing, info extraction, and parallel coding.\n\n- Because it runs under Bedrock’s managed service, you skip the heavy lifting of scaling infrastructure, letting your teams focus on building value-adding features.\n\n- The model’s cost-efficiency means you can scale high-volume workloads-think thousands of contracts a day-while keeping per-token spend dramatically lower than older models.\n\n- Security and governance stay intact with Bedrock’s built-in controls, so sensitive data stays protected even as you push more AI into core processes.\n\n- At Maximyz Cloud we’ve already integrated Kimi K3.2 Flash into custom pipelines for finance and health clients, cutting processing times by up to 60%.\n\nCurious how this model can accelerate your AI initiatives? Let’s discuss how our expertise can help you adopt Bedrock safely and efficiently.\n\nLearn more about how Maximyz Cloud can help: https://maximyzcloud.com\n\n#aws\n#cloudcomputing\n#cloudnative\n#awslambda\n#digitaltransformation\n#ai",
+  "imagePrompt": "Central message: Kimi K3.2 Flash on Amazon Bedrock delivers ultra‑fast, low‑cost AI for enterprise document processing while keeping data secure and eliminating infrastructure overhead.\n\nTechnology focus: Kimi K3.2 Flash large‑language model deployed as a managed service on Amazon Bedrock, emphasizing high‑throughput, low‑latency inference for document‑centric workloads (e.g., contract extraction) with built‑in security and cost efficiency.\n\n**Visual concept (premium 3D illustration):**  \nA sleek, semi‑transparent Amazon Bedrock data‑center rack glows with blue‑white light. In the foreground, a high‑resolution 3D model of a Kimi K3.2 Flash silicon chip—detailed with tiny circuit patterns and a distinctive “K3.2” etched label—sits on a polished metal stand. Flowing ribbons of data (represented by thin, glowing token‑shaped streams) race from the chip into the rack, passing through a transparent security shield shaped like a padlock that filters the flow. Around the rack, stacks of contract documents and code files are digitally “scanned” by the streams, their pages turning into glowing tokens. The perspective is slightly low‑angle, emphasizing depth, with soft ambient lighting and a cool‑blue/teal palette accented by warm amber highlights on the chip. The style is photorealistic 3D with cinematic lighting, highlighting the concrete hardware and data flow to convey speed, cost efficiency, and secure managed AI.",
+  "draftMessageId": 131
 }

@@ -22,7 +22,8 @@
     "51076641",
     "6daf699d73de2267209addf588bd7c73e2f8f339",
     "f940c5809bba6e4c72960f8955fc599bdeba4e89",
-    "92ed7a0effe598505ef8e32632c4ce6615a06787"
+    "92ed7a0effe598505ef8e32632c4ce6615a06787",
+    "ee015bb77ac05d5fec756b19e9a4c82c2a0a836b"
   ],
   "usedTopics": [
     "AWS post‑quantum cryptography rollout and its business impact",
@@ -49,7 +50,8 @@
     "Organization‑wide AMI governance with EC2 Allowed AMIs",
     "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime",
     "New year 2027",
-    "New year 2027"
+    "New year 2027",
+    "Kimi K3.2 Flash on Amazon Bedrock brings fast, cost‑efficient AI for enterprises"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -79,6 +81,7 @@
     "#devops",
     "#devops",
     "#ai",
-    "#digitaltransformation"
+    "#digitaltransformation",
+    "#ai"
   ]
 }
