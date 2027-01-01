@@ -48,6 +48,7 @@
     "Enhanced IoT security with P‑384 certificates for custom domains",
     "Organization‑wide AMI governance with EC2 Allowed AMIs",
     "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime",
+    "New year 2027",
     "New year 2027"
   ],
   "usedIndustries": [],
@@ -77,6 +78,7 @@
     "#iot",
     "#devops",
     "#devops",
-    "#ai"
+    "#ai",
+    "#digitaltransformation"
   ]
 }
