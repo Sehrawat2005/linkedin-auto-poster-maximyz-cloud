@@ -1,13 +1,13 @@
 {
-  "status": "awaiting_review",
+  "status": "idle",
   "telegramOffset": 827676855,
-  "topic": "New year 2027",
+  "topic": null,
   "category": null,
-  "source": "custom",
+  "source": null,
   "sourceTitle": null,
   "sourceUrl": null,
   "sourceObjectId": null,
-  "postText": "2027 is here-let’s make the cloud work for every resolution  \n\n- AI-augmented autoscaling is no longer a pilot project; at Maximyz Cloud we’ve seen 30% cost reductions for clients that switched to our predictive scaling engine in Q4 2026.  \n\n- Zero-downtime migrations are now a standard SLA. Our latest “Midnight Clock” tool synchronizes data snapshots across regions, letting businesses flip the switch at midnight without a single second of outage.  \n\n- Security-first networking is baked into every new instance. With built-in micro-segmentation and real-time threat intel, we’ve blocked over 2 billion malicious requests since the start of the year.  \n\n- Developer velocity skyrockets when infrastructure is code. Teams using our IaC templates launch production workloads in under five minutes, freeing engineers to focus on innovation instead of provisioning.  \n\nReady to start the new year with a cloud that adapts as fast as your goals? Learn how we’re powering 2027 at https://maximyzcloud.com.  \n\nWhat’s your top cloud priority for 2027?  \n\n#cloudcomputing  \n#cloud  \n#cloudnative  \n#infrastructureascode  \n#devops  \n#digitaltransformation",
-  "imagePrompt": "Central message: Maximyz Cloud’s 2027 cloud platform delivers AI‑augmented autoscaling, zero‑downtime “Midnight Clock” migrations, built‑in micro‑segmentation security, and instant IaC provisioning—making the cloud adapt instantly to any business resolution.\n\nSpecific technology: Predictive AI autoscaling engine, “Midnight Clock” cross‑region snapshot sync for zero‑downtime cut‑over, micro‑segmentation networking with real‑time threat intel, and Infrastructure‑as‑Code (IaC) templates that launch workloads in minutes.\n\n**Visual concept (isometric technology illustration, premium 3D‑style):**  \n\nAn isometric view of a sleek data‑center “control hub” shaped like a futuristic clock tower at the center. The clock face displays “00:00” with glowing hands; each hour marker is a small, transparent globe representing a cloud region. Radiating from the tower are three distinct pipelines:\n\n1. **AI‑autoscaling** – a series of glowing, AI‑styled neural‑network ribbons that expand and contract around a cluster of realistic server racks, showing workload pods dynamically scaling up and down.  \n2. **Zero‑downtime migration** – twin data‑disk arrays in opposite regions linked by a shimmering “snapshot” bridge that flips at the clock’s midnight hand, illustrated by a seamless data stream crossing without interruption.  \n3. **Micro‑segmentation security** – a mesh of fine, colored “firewall” walls encircling individual VM icons, with small shield icons and red‑orange threat‑signature icons being deflected at the perimeter in real time.  \n\nIn the foreground, a stylized IaC “code” scroll unfurls, its lines turning into glowing, pre‑wired pipelines that instantly connect to the server racks, symbolizing five‑minute provisioning.  \n\nLighting: cool‑blue and teal ambient glow from the cloud infrastructure, warm amber from the clock tower’s midnight hand, and crisp white highlights on the security mesh. Palette: deep navy background, electric cyan, amber, and subtle magenta accents for AI ribbons. Perspective emphasizes depth, with the clock tower as the focal point and surrounding elements orbiting it, conveying a unified, adaptive cloud ecosystem for 2027.",
-  "draftMessageId": 129
+  "postText": null,
+  "imagePrompt": null,
+  "draftMessageId": null
 }
