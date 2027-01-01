@@ -47,7 +47,8 @@
     "Impact of AWS IoT FleetWise pricing model on fleet telemetry costs",
     "Enhanced IoT security with P‑384 certificates for custom domains",
     "Organization‑wide AMI governance with EC2 Allowed AMIs",
-    "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime"
+    "RDS Blue/Green Deployments now enable encryption key changes with minimal downtime",
+    "New year 2027"
   ],
   "usedIndustries": [],
   "usedHashtags": [
@@ -75,6 +76,7 @@
     "#ec2",
     "#iot",
     "#devops",
-    "#devops"
+    "#devops",
+    "#ai"
   ]
 }
